@@ -151,7 +151,7 @@ public class Affectation {
             if (attribution.containsKey(p)) {
                 sb.append(p.getNom()).append(":").append(attribution.get(p)).append("\n"); // Retour à la ligne
             }
-        }
+        }   
 
         return sb.toString().trim(); // On enlève le dernier saut de ligne superflu
     }
