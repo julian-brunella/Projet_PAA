@@ -23,7 +23,7 @@ import java.util.Set;
  */
 public class Affectation {
     private final Groupe groupe; // Objet de la classe Groupe, pour accéder aux personnes et au graphe des conflits
-    private final Map<Personne, Integer> attribution; // Associe chaque personne à son numéro de chambre
+    private final Map<Personne, String> attribution; // Associe chaque personne à son numéro de chambre
 
     /**
      * Constructeur d'une Affectation.
@@ -35,13 +35,18 @@ public class Affectation {
         this.attribution = new HashMap<>();
     }
 
+    public Affectation(Affectation autre) {
+        this.groupe = autre.groupe;
+        this.attribution = new HashMap<>(autre.attribution);
+    }
+
     /**
      * Attribue une chambre à une personne.
      *
      * @param personne Le participant à qui on va attribuer la chambre.
      * @param chambre Le numéro de la chambre.
      */
-    public void attribuerChambre(Personne personne, int chambre) {
+    public void attribuerChambre(Personne personne, String chambre) {
         this.attribution.put(personne, chambre);
     }
 
@@ -51,19 +56,12 @@ public class Affectation {
      *
      * @param nom1 Le nom de la première personne.
      * @param nom2 Le nom de la seconde personne.
-     * @throws SaisieInvalideException Si l'une des personnes n'existe pas ou n'a pas de chambre.
+     * @throws SaisieInvalideException Si l'une des personnes n'existe pas, si les deux noms sont identiques ou si l'une n'a pas de chambre.
      */
     public void echangerChambres(String nom1, String nom2) throws SaisieInvalideException {
         // On cherche les personnes
-        Personne p1 = null;
-        Personne p2 = null;
-        for (Personne p : groupe.getPersonnes()) {
-            if (p.getNom().equals(nom1)) {
-                p1 = p;
-            } else if (p.getNom().equals(nom2)) {
-                p2 = p;
-            }
-        }
+        Personne p1 = groupe.getPersonne(nom1);
+        Personne p2 = groupe.getPersonne(nom2);
 
         // Gestion des erreurs : vérification de l'existence des personnes
         if (p1 == null) {
@@ -75,39 +73,55 @@ public class Affectation {
             throw new SaisieInvalideException("La personne \"" + nom2 + "\" n'existe pas dans le groupe.");
         }
 
-        // Echange des valeurs
+        // Gestion des erreurs : cas où l'utilisateur demande d'échanger une personne avec elle-même
+        if (p1.equals(p2)) {
+            throw new SaisieInvalideException("Impossible d'échanger : la même personne (\"" + nom1 + "\") a été donnée deux fois.");
+        }
+
         // Vérification qu'elles ont bien une chambre attribuée avant de faire l'échange
         if (!attribution.containsKey(p1) || !attribution.containsKey(p2)) {
             throw new SaisieInvalideException("Impossible d'échanger : au moins l'une de ces personnes n'a pas encore de chambre.");
         }
 
         // On fait l'échange à partir de là, après la vérification
-        int chambre1 = attribution.get(p1);
-        int chambre2 = attribution.get(p2);
+        echangerChambres(p1, p2);
+    }
+
+
+    public void echangerChambres(Personne p1, Personne p2) {
+        String chambre1 = attribution.get(p1);
+        String chambre2 = attribution.get(p2);
+        if (chambre1 == null || chambre2 == null) {
+            throw new IllegalArgumentException("Impossible d'échanger : au moins l'une des personnes n'a pas de chambre.");
+        }
         attribution.put(p1, chambre2);
         attribution.put(p2, chambre1);
     }
 
     /**
-     * 
-     * @param personne
-     * @return
+     * Vérifie si une personne est jalouse selon les règles métier du sujet.
+     * Une personne est jalouse si au moins un de ses voisins de conflit possède une chambre qu'elle préfère à la sienne.
+     *
+     * @param personne La personne dont on veut évaluer la jalousie.
+     * @return true si la personne est jalouse, false sinon.
+     * @throws IllegalArgumentException Si la personne n'a pas encore de chambre attribuée.
      */
     public boolean estJalouse(Personne personne){
-        //recupere la position de la chambre dans la liste de la personne
-        Integer chambrePersonne=this.attribution.get(personne);
-        //Si la chambre n'a pas encore été affecté
+        // Recupère la position de la chambre dans la liste de la personne
+        String chambrePersonne=this.attribution.get(personne);
+
+        // Si la chambre n'a pas encore été affecté
         if (chambrePersonne==null){
             throw new IllegalArgumentException(personne.getNom()+" n'a pas de chambre.");
         }
 
-        //On recupere les gens que la personne aime pas
+        // On recupère les gens que la personne aime pas
         Set<Personne> voisinsConflits=this.groupe.getVoisinsConflit(personne);
 
         for (Personne pConflit:voisinsConflits){
-            Integer chambrePConflit=this.attribution.get(pConflit);
+            String chambrePConflit=this.attribution.get(pConflit);
 
-            //Regarde si le rang de la chambre de la personne qu'elle aime pas est plus haut que la sienne
+            // Regarde si le rang de la chambre de la personne qu'elle aime pas est plus haut que la sienne
             if (chambrePConflit!=null && personne.prefere(chambrePConflit,chambrePersonne)){
                 return true;
             }
@@ -154,5 +168,9 @@ public class Affectation {
         }   
 
         return sb.toString().trim(); // On enlève le dernier saut de ligne superflu
+    }
+
+    public String getChambre(Personne personne) {
+        return this.attribution.get(personne);
     }
 }

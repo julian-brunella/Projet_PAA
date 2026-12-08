@@ -5,16 +5,18 @@ import main.java.voyage.model.Affectation;
 import main.java.voyage.model.Personne;
 import main.java.voyage.model.Groupe;
 import main.java.voyage.solver.SolveurNaif;
+import main.java.voyage.solver.Solveur;
 
 import java.util.ArrayList;
 import java.util.Scanner;
+import java.util.List;
 
 /**
  * Interface en ligne de commande depuis le terminal permettant à l'utilisateur de:
  * <ul>
  *   <li>Configurer le groupe (ex donner le nombre de participants, les relations etc)
- *   <li> Visualiser le groupe en affichant les les personnes, relations et chambres
- *   <li> Modifier les chambres affecrés aux participants et leurs relations.
+ *   <li> Visualiser le groupe en affichant les personnes, relations et chambres
+ *   <li> Modifier les chambres affectées aux participants et leurs relations.
  * </ul>
  */
 
@@ -38,10 +40,10 @@ public class InterfaceTextuelle{
         System.out.println("Groupe créé avec "+nbPersonnes+" participants de A à "+ (char)('A'+nbPersonnes-1)+ " et "+nbPersonnes+ " chambres.");
 
         //Menu de configuration pour initialiser le groupe
-        exectuerMenuConfiguration();
+        executerMenuConfiguration();
 
         //Solution naïve
-        SolveurNaif solveur=new SolveurNaif();
+        Solveur solveur = new SolveurNaif();
         this.affectation=solveur.solve(this.groupe);
         System.out.println(" Solution initiale proposée");
         afficherAffectationCourante();
@@ -76,7 +78,7 @@ public class InterfaceTextuelle{
      *Menu pour ajouter des préférences et des relations
      *Vérifie également que les participants possède une liste de préférences complete
      */
-    private void exectuerMenuConfiguration(){
+    private void executerMenuConfiguration(){
         boolean configurationTerminee=false;
         while (!configurationTerminee){
             System.out.println("\n Menu de configuration du groupe");
@@ -137,19 +139,18 @@ public class InterfaceTextuelle{
             System.out.println("Erreur, assurez-vous d'avoir écrit comme dans l'exemple montré.");
             return;
         }
-        String nom=tokens[0].toUpperCase();
-        ArrayList<Integer> preferences=new ArrayList<>();
+        String nom = tokens[0].toUpperCase();
+        List<String> preferences = new ArrayList<>();
 
-        try{
-            for (int i=1;i<tokens.length;i++){
-                preferences.add(Integer.parseInt(tokens[i]));
-            }
+        for (int i = 1; i < tokens.length; i++) {
+            preferences.add(tokens[i]);
+        }
+
+        try {
             groupe.definirPreferences(nom, preferences);
-            System.out.println("Préférences enregistrées pour "+nom+".");
-        }catch (NumberFormatException e){
-            System.out.println("Erreur, les numéros de chambres sont des entiers naturels");
-        }catch (SaisieInvalideException e){
-            System.out.println("Erreur, "+e.getMessage());
+            System.out.println("Préférences enregistrées pour " + nom + ".");
+        } catch (SaisieInvalideException e) {
+            System.out.println("Erreur, " + e.getMessage());
         }
     }
 

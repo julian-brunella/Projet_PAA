@@ -1,53 +1,51 @@
 package main.java.voyage.solver;
 
-import java.util.Set;
-import java.util.HashSet;
-
+import main.java.voyage.model.Affectation;
 import main.java.voyage.model.Groupe;
 import main.java.voyage.model.Personne;
-import main.java.voyage.model.Affectation;
+
+import java.util.Set;
 
 /**
- * Implémentation de l'algorithme pour résoudre le problème d'affectation de chambres pour le voyage.
- * Algorithme naïf pour le moment (Partie 1).
+ * Implémentation de l'algorithme naïf pour résoudre le problème d'affectation de chambres pour le voyage.
+ * Chaque participant reçoit sa chambre préférée parmi celles encore disponibles.
  *
- * Liste de méthodes :
+ * Liste des méthodes :
  * <ul>
- *   <li> solve : résout le problème.
+ *   <li>solve : résout le problème de manière gloutonne (non-optimale).</li>
  * </ul>
  */
-public class SolveurNaif{
+public class SolveurNaif implements Solveur {
 
     /**
      * Résout de manière naïve (non-optimale) le problème d'attribution des chambres.
      *
      * @param groupe L'instance du groupe de personnes dans le problème.
-     * @return Une affectation (non-optimale) qui résout le problème.
+     * @return Une affectation initiale (non-optimale) qui résout le problème.
      */
-    public Affectation solve(Groupe groupe){
-        // On crée l'affectation, que l'on va renvoyer à la fin.
+    @Override
+    public Affectation solve(Groupe groupe) {
+        // On crée l'affectation que l'on va renvoyer à la fin
         Affectation affectation = new Affectation(groupe);
 
-        // On crée la liste de chambres disponibles pour suivre au fur et à mesure lesquelles le sont toujours.
-        Set<Integer> chambresDisponibles = new HashSet<>();
-        for (int i = 1 ; i <= groupe.getNbChambres() ; i++){
-            chambresDisponibles.add(i);
-        }
+        // On récupère une copie de l'ensemble des chambres du groupe pour suivre celles qui restent disponibles
+        Set<String> chambresDisponibles = groupe.getChambres();
 
         // On parcourt l'ensemble de toutes les personnes du voyage
-        for (Personne personne : groupe.getPersonnes()){
-            // Pour chaque personne, on regarde chacune de ses préférences
-            for (Integer chambreVoulue : personne.getPreferences()){
-                // Si la chambre regardée est disponible, on lui attribue celle-ci.
-                if (chambresDisponibles.contains(chambreVoulue)){
+        for (Personne personne : groupe.getPersonnes()) {
+            // Pour chaque personne, on parcourt ses préférences de la plus appréciée à la moins appréciée
+            for (String chambreVoulue : personne.getPreferences()) {
+                // Si la chambre regardée est encore disponible, on lui attribue celle-ci
+                if (chambresDisponibles.contains(chambreVoulue)) {
                     affectation.attribuerChambre(personne, chambreVoulue);
                     chambresDisponibles.remove(chambreVoulue);
-                    // Dans de cas, on met fin à la deuxième boucle for, puisque le problème est résolue pour la personne étudiée.
+                    // On met fin à la boucle interne puisqu'une chambre a été trouvée pour cette personne
                     break;
                 }
             }
         }
-        // On renvoie simplement l'affectation finale (non-optimale).
+
+        // On renvoie l'affectation initiale construite
         return affectation;
     }
 }

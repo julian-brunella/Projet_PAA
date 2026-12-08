@@ -8,6 +8,8 @@ import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
+import java.util.LinkedHashSet;
+import java.util.List;
 
 /**
  * Représente le groupe de participants au voyage : contient le nombre de chambres ainsi que le graphe non orienté des relations entre les personnes.
@@ -24,28 +26,39 @@ import java.util.Set;
  * </ul>
  */
 public class Groupe {
-    private final int nbPersonnes; // représente le nombre de personnes (et donc de chambres) dans le voyage
     private final Map<String, Personne> personnesParNom; // association entre le nom ("A", "B", ...) et l'objet Personne correspondant
     private final Map<Personne, Set<Personne>> grapheVoyage; // graphe non orienté des relations "ne s'aiment pas" représenté par une liste d'adjacence
+    private final Set<String> chambres;
 
-    /**
-     * Constructeur de Groupe.
-     * Initialise automatiquement les participants nommés de "A" à la n-ième lettre de l'alphabet, sans conflit au départ.
-     *
-     * @param nbPersonnes Le nombre total de personnes (et de chambres) dans le groupe.
-     */
-    public Groupe(int nbPersonnes) {
-        this.nbPersonnes = nbPersonnes;
-        this.personnesParNom = new LinkedHashMap<>(); // LinkedHashMap pour conserver l'ordre d'insertion "A", "B", "C", ...
+    public Groupe() {
+        this.personnesParNom = new LinkedHashMap<>();
         this.grapheVoyage = new HashMap<>();
+        this.chambres = new LinkedHashSet<>();
+    }
 
-        // On crée automatiquement les nbPersonnes du groupe nommées avec les lettres de l'alphabet dans l'ordre
+    public Groupe(int nbPersonnes) {
+        this();
         for (int i = 0; i < nbPersonnes; i++) {
-            String nom = String.valueOf((char) ('A' + i));
-            Personne nouvellePersonne = new Personne(nom); // Création de la personne
-            this.personnesParNom.put(nom, nouvellePersonne); // On l'ajoute dans l'association Nom / Personne
-            this.grapheVoyage.put(nouvellePersonne, new HashSet<>()); // On l'ajoute dans le graphe, avec au départ aucune relation de conflit
+            ajouterPersonne(String.valueOf((char) ('A' + i)));
+            ajouterChambre(String.valueOf(i + 1));
         }
+    }
+
+
+    public void ajouterPersonne(String nom) {
+        if (personnesParNom.containsKey(nom)) {
+            throw new IllegalArgumentException("La personne \"" + nom + "\" existe déjà dans le groupe.");
+        }
+        Personne nouvellePersonne = new Personne(nom);
+        this.personnesParNom.put(nom, nouvellePersonne);
+        this.grapheVoyage.put(nouvellePersonne, new HashSet<>());
+    }
+
+    public void ajouterChambre(String nom) {
+        if (chambres.contains(nom)) {
+            throw new IllegalArgumentException("La chambre \"" + nom + "\" existe déjà dans le groupe.");
+        }
+        this.chambres.add(nom);
     }
 
     /**
@@ -73,6 +86,10 @@ public class Groupe {
             throw new IllegalArgumentException("La même personne a été donnée");
         }
 
+        if (this.grapheVoyage.get(p1).contains(p2)) {
+            throw new IllegalArgumentException("La relation de conflit entre \"" + nom1 + "\" et \"" + nom2 + "\" existe déjà.");
+        }
+
         // La relation "ne s'aiment pas" est symétrique (graphe non orienté) :
         // on ajoute donc chaque personne dans les voisins de conflit de l'autre
         this.grapheVoyage.get(p1).add(p2);
@@ -86,13 +103,13 @@ public class Groupe {
      * @param preferences La liste ordonnée des numéros de chambres souhaités.
      * @throws SaisieInvalideException si la personne n'existe pas ou si la liste de préférences est invalide (taille incorrecte, doublons ou numéros hors bornes).
      */
-    public void definirPreferences(String nom, ArrayList<Integer> preferences) throws SaisieInvalideException {
+    public void definirPreferences(String nom, List<String> preferences) throws SaisieInvalideException {
         // On recherche la personne correspondante à partir de son nom
         Personne p = personnesParNom.get(nom);
 
         // Si la personne existe bien dans le groupe, on lui délègue la vérification et l'enregistrement des préférences
         if (p != null) {
-            p.definirPreferences(preferences, this.nbPersonnes);
+            p.definirPreferences(preferences, this.chambres);
         } else {
             throw new SaisieInvalideException("La personne \"" + nom + "\" n'existe pas dans le groupe.");
         }
@@ -109,7 +126,7 @@ public class Groupe {
 
         // On vérifie pour chaque personne du groupe si sa liste de préférences contient bien toutes les chambres
         for (Personne p : personnesParNom.values()) {
-            if (!p.aDesPreferencesCompletes(this.nbPersonnes)) {
+            if (!p.aDesPreferencesCompletes(this.chambres.size())) {
                 personnesIncompletes.add(p);
             }
         }
@@ -151,6 +168,15 @@ public class Groupe {
      * @return Le nombre de chambres.
      */
     public int getNbChambres() {
-        return this.nbPersonnes;
+        return this.chambres.size();
+    }
+
+
+    public Set<String> getChambres() {
+        return new LinkedHashSet<>(this.chambres);
+    }
+
+    public Personne getPersonne(String nom) {
+        return this.personnesParNom.get(nom);
     }
 }
