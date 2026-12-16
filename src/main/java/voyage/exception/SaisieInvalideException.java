@@ -7,6 +7,7 @@ public class SaisieInvalideException extends Exception {
 
     /**
      * Construit une nouvelle exception avec le message d'erreur spécifié.
+     *
      * @param message Le détail de l'erreur.
      */
     public SaisieInvalideException(String message) {

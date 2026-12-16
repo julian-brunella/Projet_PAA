@@ -1,21 +1,24 @@
 package main.java.voyage.exception;
+
 /**
- * Excpetion lancée lorsque il y a une erreur de syntaxe, d'ordre ou de cohérence
+ * Exception lancée lorsqu'il y a une erreur de syntaxe, d'ordre ou de cohérence
  */
 
-public class FormatFichierException extends Exception{
+public class FormatFichierException extends Exception {
     private final int numeroLigne;
 
     /**
-     * Récupere le numéro de la ligne où l'erreur a lieu et affiche un message d'erreur
+     * Récupère le numéro de la ligne où l'erreur a lieu et affiche un message d'erreur
+     *
      * @param numeroLigne numéro de la ligne où l'erreur a lieu
-     * @param message message expliquant l'erreur
+     * @param message     message expliquant l'erreur
      */
-    public FormatFichierException(int numeroLigne, String message){
-        super(numeroLigne>0 ? "Erreur à la ligne "+numeroLigne+": "+message : "Erreur dans le fichier : "+message);
-    this.numeroLigne=numeroLigne;
+    public FormatFichierException(int numeroLigne, String message) {
+        super(numeroLigne > 0 ? "Erreur à la ligne " + numeroLigne + " : " + message : "Erreur dans le fichier : " + message);
+        this.numeroLigne = numeroLigne;
     }
-    public int getNumeroLigne(){
+
+    public int getNumeroLigne() {
         return numeroLigne;
     }
 }

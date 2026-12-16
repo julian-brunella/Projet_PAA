@@ -62,7 +62,7 @@ public class LecteurFichier{
                 int indexOuvrante=sansPoint.indexOf('(');
                 int indexFermante=sansPoint.lastIndexOf(')');
                 if (indexOuvrante==-1 || indexFermante==-1 || indexFermante!=sansPoint.length()-1 || indexOuvrante>indexFermante){
-                    throw new FormatFichierException(numLigne, "Parenthèses mals placées dans le fichier.");
+                    throw new FormatFichierException(numLigne, "Parenthèses mal placées dans le fichier.");
                 }
 
                 String motCle=sansPoint.substring(0,indexOuvrante).trim();
@@ -84,8 +84,8 @@ public class LecteurFichier{
                     if (arg.isEmpty()){
                         throw new FormatFichierException(numLigne,"Paramètre vide entre deux virgules.");
                     }
-                    if (!arg.matches("[a-zA-Z0-9]+")){
-                        throw new FormatFichierException(numLigne,"Caractères invalides.");
+                    if (!arg.matches("[a-zA-Z0-9]+")) {
+                        throw new FormatFichierException(numLigne, "Le nom \"" + arg + "\" est invalide (seules les lettres et les chiffres sont autorisés).");
                     }
                     args[i]=arg;
                 }
@@ -100,8 +100,11 @@ public class LecteurFichier{
                         break;
 
                     case "chambre":
-                        if (etape==ETAPE_PERSONNE){
-                            etape=ETAPE_CHAMBRE;
+                        if (etape == ETAPE_PERSONNE) {
+                            if (groupe.getPersonnes().isEmpty()) {
+                                throw new FormatFichierException(numLigne, "Vous devez définir au moins une personne avant de définir les chambres.");
+                            }
+                            etape = ETAPE_CHAMBRE;
                         }
                         else if (etape !=ETAPE_CHAMBRE){
                             throw new FormatFichierException(numLigne,"Mauvais endroit pour déclarer les chambres.");
@@ -111,6 +114,9 @@ public class LecteurFichier{
 
                     case "deteste":
                         if (etape==ETAPE_CHAMBRE){
+                            if (groupe.getPersonnes().size() != groupe.getNbChambres()) {
+                                throw new FormatFichierException(numLigne, "Le nombre de chambres (" + groupe.getNbChambres() + ") doit être égal au nombre de personnes (" + groupe.getPersonnes().size() + ").");
+                            }
                             etape=ETAPE_DETESTE;
                         }
                         else if (etape!=ETAPE_DETESTE){
@@ -118,8 +124,15 @@ public class LecteurFichier{
                         }
                         traiterDeteste(groupe,args,numLigne);
                         break;
+
                     case "preferences":
-                        if (etape==ETAPE_CHAMBRE || etape==ETAPE_DETESTE){
+                        if (etape==ETAPE_CHAMBRE){
+                            if (groupe.getPersonnes().size() != groupe.getNbChambres()) {
+                                throw new FormatFichierException(numLigne, "Le nombre de chambres (" + groupe.getNbChambres() + ") doit être égal au nombre de personnes (" + groupe.getPersonnes().size() + ").");
+                            }
+                            etape = ETAPE_PREFERENCES;
+                        }
+                        else if (etape==ETAPE_DETESTE){
                             etape=ETAPE_PREFERENCES;
                         }
                         else if (etape!=ETAPE_PREFERENCES){
@@ -183,17 +196,17 @@ public class LecteurFichier{
 
     private static void traiterPreferences(Groupe groupe, String[] args, int numLigne) throws FormatFichierException{
         int nbChambres=groupe.getNbChambres();
-        if (args.length!=nbChambres+1){
-            throw new FormatFichierException(numLigne,"Nombre de paramètre incorrect "+args.length+ " au lieu de "+(nbChambres+1)+".");
+        if (args.length != nbChambres + 1) {
+            throw new FormatFichierException(numLigne, "Nombre de paramètres incorrect : " + args.length + " au lieu de " + (nbChambres + 1) + ".");
         }
 
-        String nomPersonne=args[0];
-        Personne p=groupe.getPersonne(nomPersonne);
-        if (p==null){
-            throw new FormatFichierException(numLigne,"La personne donnée n'existe pas.");
+        String nomPersonne = args[0];
+        Personne p = groupe.getPersonne(nomPersonne);
+        if (p == null) {
+            throw new FormatFichierException(numLigne, "La personne \"" + nomPersonne + "\" n'existe pas.");
         }
-        if (p.aDesPreferencesCompletes(nbChambres)){
-            throw new FormatFichierException(numLigne,"Les préférences de la personne sont déjà complètes.");
+        if (p.aDesPreferencesCompletes(nbChambres)) {
+            throw new FormatFichierException(numLigne, "Les préférences de \"" + nomPersonne + "\" ont déjà été définies.");
         }
 
         List<String> prefs=new ArrayList<>();
@@ -229,7 +242,7 @@ public class LecteurFichier{
                     noms.append(", ");
                 }
             }
-            throw new FormatFichierException(-1, "Préférences manquantes pour :"+noms+".");
+            throw new FormatFichierException(-1, "Préférences manquantes pour : "+noms+".");
         }
     }
 }

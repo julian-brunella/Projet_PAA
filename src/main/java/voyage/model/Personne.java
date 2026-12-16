@@ -2,16 +2,11 @@ package main.java.voyage.model;
 
 import main.java.voyage.exception.SaisieInvalideException;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-import java.util.Map;
-import java.util.HashMap;
-import java.util.Set;
+import java.util.*;
 
 /**
  * Représente un participant au voyage : ses informations et sa liste de préférence de chambre.
- *
+ * <p>
  * Liste des méthodes :
  * <ul>
  *   <li>definirPreferences : enregistre la liste de préférence de la personne tout en vérifiant si elle est valable.</li>
@@ -22,7 +17,7 @@ import java.util.Set;
  * </ul>
  */
 public class Personne {
-    private final String nom; // une seule lettre "A", "B", "C", ...
+    private final String nom; // identifiant alphanumérique de la personne (ex: "A", "Alice", "pers1", ...)
     private final List<String> preferences; // liste de préférences de la personne
     private final Map<String, Integer> rangChambres; // stocke le rang d'une chambre (indice). C'est une optimisation pour effectuer des comparaisons très rapidement.
 
@@ -33,17 +28,17 @@ public class Personne {
      */
     public Personne(String nom) {
         this.nom = nom;
-        this.preferences = new java.util.ArrayList<>();
-        this.rangChambres = new java.util.HashMap<>();
+        this.preferences = new ArrayList<>();
+        this.rangChambres = new HashMap<>();
     }
 
     /**
      * Définit et valide la liste de préférences de la personne.
      * Appelée notamment quand la personne change sa liste de préférences.
      *
-     * @param nouvellesPreferences Liste ordonnée des numéros de chambres.
-     * @param chambresValides L'ensemble des chambres existantes dans le groupe.
-     * @throws SaisieInvalideException si la taille est incorrecte, s'il y a des doublons ou des numéros invalides.
+     * @param nouvellesPreferences Liste ordonnée des noms de chambres.
+     * @param chambresValides      L'ensemble des chambres existantes dans le groupe.
+     * @throws SaisieInvalideException si la taille est incorrecte, s'il y a des doublons ou des chambres inexistantes.
      */
     public void definirPreferences(List<String> nouvellesPreferences, Set<String> chambresValides) throws SaisieInvalideException {
         // Gestion des erreurs : cas où la liste de préférence ne contient pas nbChambres,
@@ -59,8 +54,7 @@ public class Personne {
 
         // On parcourt chaque chambre dans la liste de préférences actuelle de l'utilisateur
         for (String chambre : nouvellesPreferences) {
-            // Gestion des erreurs : cas où le numéro de chambre est invalide.
-            // Les numéros de chambres sont compris entre 1 et nbChambres.
+            // Gestion des erreurs : cas où la chambre n'existe pas dans le groupe.
             if (!chambresValides.contains(chambre)) {
                 // On lève l'Exception SaisieInvalideException
                 throw new SaisieInvalideException("La chambre \"" + chambre + "\" n'existe pas dans le groupe.");
@@ -86,7 +80,7 @@ public class Personne {
     }
 
     /**
-     * Vérifie si la personne a défini l'intégralité de ses préférences (aucun oublie effectué).
+     * Vérifie si la personne a défini l'intégralité de ses préférences (aucun oubli effectué).
      *
      * @param nbChambres Le nombre total de chambres.
      * @return true si les préférences sont complètes, false sinon.
@@ -98,12 +92,12 @@ public class Personne {
     /**
      * Indique si la personne préfère strictement la chambre A à la chambre B.
      *
-     * @param chambreA Numéro de la première chambre.
-     * @param chambreB Numéro de la seconde chambre.
+     * @param chambreA Nom de la première chambre.
+     * @param chambreB Nom de la seconde chambre.
      * @return true si la chambre A est préférée à la chambre B.
      * @throws IllegalArgumentException si l'une des chambres n'est pas dans les préférences enregistrées.
      */
-    public boolean prefere(String chambreA, String chambreB){
+    public boolean prefere(String chambreA, String chambreB) {
         // Gestion des erreurs : cas où la chambre n'existe pas dans la liste de préférences de la personne.
         if (!rangChambres.containsKey(chambreA) || !rangChambres.containsKey(chambreB)) {
             // On lève l'Exception IllegalArgumentException

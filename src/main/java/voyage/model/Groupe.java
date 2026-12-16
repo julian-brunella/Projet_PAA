@@ -23,6 +23,10 @@ import java.util.List;
  *   <li>getVoisinsConflit : renvoie l'ensemble des personnes qu'une personne donnée n'aime pas.</li>
  *   <li>getPersonnes : renvoie la liste de toutes les personnes du groupe.</li>
  *   <li>getNbChambres : renvoie le nombre total de chambres (égal au nombre de personnes).</li>
+ *   <li>ajouterPersonne : ajoute une nouvelle personne dans le groupe.</li>
+ *   <li>ajouterChambre : ajoute une nouvelle chambre dans le groupe.</li>
+ *   <li>getChambres : renvoie l'ensemble des noms de chambres du groupe.</li>
+ *   <li>getPersonne : renvoie l'objet Personne correspondant à un nom donné.</li>
  * </ul>
  */
 public class Groupe {
@@ -30,12 +34,21 @@ public class Groupe {
     private final Map<Personne, Set<Personne>> grapheVoyage; // graphe non orienté des relations "ne s'aiment pas" représenté par une liste d'adjacence
     private final Set<String> chambres;
 
+    /**
+     * Constructeur par défaut créant un groupe vide (utilisé lors du chargement depuis un fichier).
+     */
     public Groupe() {
         this.personnesParNom = new LinkedHashMap<>();
         this.grapheVoyage = new HashMap<>();
         this.chambres = new LinkedHashSet<>();
     }
 
+    /**
+     * Constructeur pour laPartie 1 créant automatiquement nbPersonnes participants (de A à Z)
+     * et nbPersonnes chambres numérotées de 1 à nbPersonnes.
+     *
+     * @param nbPersonnes Le nombre de personnes (et de chambres) dans le groupe.
+     */
     public Groupe(int nbPersonnes) {
         this();
         for (int i = 0; i < nbPersonnes; i++) {
@@ -45,6 +58,12 @@ public class Groupe {
     }
 
 
+    /**
+     * Ajoute une nouvelle personne au groupe et initialise son ensemble de conflits.
+     *
+     * @param nom Le nom alphanumérique de la personne à ajouter.
+     * @throws IllegalArgumentException si une personne portant ce nom existe déjà.
+     */
     public void ajouterPersonne(String nom) {
         if (personnesParNom.containsKey(nom)) {
             throw new IllegalArgumentException("La personne \"" + nom + "\" existe déjà dans le groupe.");
@@ -54,6 +73,12 @@ public class Groupe {
         this.grapheVoyage.put(nouvellePersonne, new HashSet<>());
     }
 
+    /**
+     * Ajoute une nouvelle chambre disponible au groupe.
+     *
+     * @param nom Le nom alphanumérique de la chambre à ajouter.
+     * @throws IllegalArgumentException si une chambre portant ce nom existe déjà.
+     */
     public void ajouterChambre(String nom) {
         if (chambres.contains(nom)) {
             throw new IllegalArgumentException("La chambre \"" + nom + "\" existe déjà dans le groupe.");
@@ -99,9 +124,9 @@ public class Groupe {
     /**
      * Définit la liste de préférences d'une personne du groupe en lui déléguant la validation et l'enregistrement.
      *
-     * @param nom Le nom de la personne concernée.
-     * @param preferences La liste ordonnée des numéros de chambres souhaités.
-     * @throws SaisieInvalideException si la personne n'existe pas ou si la liste de préférences est invalide (taille incorrecte, doublons ou numéros hors bornes).
+     * @param nom         Le nom de la personne concernée.
+     * @param preferences La liste ordonnée des noms de chambres souhaités.
+     * @throws SaisieInvalideException si la personne n'existe pas ou si la liste de préférences est invalide (taille incorrecte, doublons ou chambres inexistantes).
      */
     public void definirPreferences(String nom, List<String> preferences) throws SaisieInvalideException {
         // On recherche la personne correspondante à partir de son nom
@@ -153,7 +178,7 @@ public class Groupe {
     }
 
     /**
-     * Retourne la liste de toutes les personnes du groupe dans l'ordre alphabétique.
+     * Retourne la liste de toutes les personnes du groupe dans leur ordre d'ajout.
      * Renvoie une copie de la liste pour respecter le principe d'encapsulation.
      *
      * @return La liste des participants du groupe.
@@ -172,10 +197,21 @@ public class Groupe {
     }
 
 
+    /**
+     * Retourne une copie de l'ensemble des chambres du groupe dans leur ordre d'ajout.
+     *
+     * @return L'ensemble des noms de chambres.
+     */
     public Set<String> getChambres() {
         return new LinkedHashSet<>(this.chambres);
     }
 
+    /**
+     * Recherche et retourne une personne du groupe à partir de son nom.
+     *
+     * @param nom Le nom de la personne recherchée.
+     * @return L'objet Personne correspondant, ou null si elle n'existe pas.
+     */
     public Personne getPersonne(String nom) {
         return this.personnesParNom.get(nom);
     }

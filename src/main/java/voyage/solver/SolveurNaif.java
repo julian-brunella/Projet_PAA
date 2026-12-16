@@ -9,7 +9,7 @@ import java.util.Set;
 /**
  * Implémentation de l'algorithme naïf pour résoudre le problème d'affectation de chambres pour le voyage.
  * Chaque participant reçoit sa chambre préférée parmi celles encore disponibles.
- *
+ * <p>
  * Liste des méthodes :
  * <ul>
  *   <li>solve : résout le problème de manière gloutonne (non-optimale).</li>
