@@ -1,4 +1,4 @@
-package main.java.voyage.ui;
+package main.java.voyage.gui;
 
 import javafx.application.Application;
 import javafx.scene.Scene;
@@ -15,6 +15,12 @@ import javafx.stage.Stage;
  * </ul>
  */
 public class InterfaceGraphique extends Application {
+
+    /**
+     * Constructeur par défaut de InterfaceGraphique.
+     */
+    public InterfaceGraphique() {
+    }
 
     /**
      * Initialise et affiche la fenêtre principale de l'application.

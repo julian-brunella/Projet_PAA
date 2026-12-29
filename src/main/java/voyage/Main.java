@@ -8,14 +8,23 @@ import main.java.voyage.ui.InterfaceTextuelle;
 import java.io.IOException;
 
 /**
- * Programme qui lance le projet
+ * Programme qui lance le projet.
  */
 
 public class Main {
-    /**
-     * Lance l'interface textuelle sur le terminal
-     */
 
+    /**
+     * Constructeur privé empêchant l'instanciation de la classe utilitaire Main (pour éviter le warning lors de la génération de la Javadoc).
+     */
+    private Main() {
+    }
+
+    /**
+     * Lance le mode manuel (Partie 1) sans argument,
+     * ou charge un fichier texte (Partie 2) si un chemin de fichier est fourni.
+     *
+     * @param args Arguments de la ligne de commande (aucun ou chemin du fichier de groupe).
+     */
     public static void main(String[] args) {
         InterfaceTextuelle interfaceTextuelle = new InterfaceTextuelle();
 

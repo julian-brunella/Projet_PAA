@@ -6,10 +6,10 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
-import java.util.Map;
-import java.util.Set;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
 /**
  * Représente le groupe de participants au voyage : contient le nombre de chambres ainsi que le graphe non orienté des relations entre les personnes.
@@ -44,29 +44,32 @@ public class Groupe {
     }
 
     /**
-     * Constructeur pour laPartie 1 créant automatiquement nbPersonnes participants (de A à Z)
+     * Constructeur pour la Partie 1 créant automatiquement nbPersonnes participants (de A à Z)
      * et nbPersonnes chambres numérotées de 1 à nbPersonnes.
      *
      * @param nbPersonnes Le nombre de personnes (et de chambres) dans le groupe.
      */
     public Groupe(int nbPersonnes) {
         this();
-        for (int i = 0; i < nbPersonnes; i++) {
-            ajouterPersonne(String.valueOf((char) ('A' + i)));
-            ajouterChambre(String.valueOf(i + 1));
+        try {
+            for (int i = 0; i < nbPersonnes; i++) {
+                ajouterPersonne(String.valueOf((char) ('A' + i)));
+                ajouterChambre(String.valueOf(i + 1));
+            }
+        } catch (SaisieInvalideException e) {
+            throw new IllegalStateException("Erreur interne lors de l'initialisation du groupe.", e);
         }
     }
-
 
     /**
      * Ajoute une nouvelle personne au groupe et initialise son ensemble de conflits.
      *
      * @param nom Le nom alphanumérique de la personne à ajouter.
-     * @throws IllegalArgumentException si une personne portant ce nom existe déjà.
+     * @throws SaisieInvalideException si une personne portant ce nom existe déjà dans le groupe.
      */
-    public void ajouterPersonne(String nom) {
+    public void ajouterPersonne(String nom) throws SaisieInvalideException {
         if (personnesParNom.containsKey(nom)) {
-            throw new IllegalArgumentException("La personne \"" + nom + "\" existe déjà dans le groupe.");
+            throw new SaisieInvalideException("La personne \"" + nom + "\" existe déjà dans le groupe.");
         }
         Personne nouvellePersonne = new Personne(nom);
         this.personnesParNom.put(nom, nouvellePersonne);
@@ -77,11 +80,11 @@ public class Groupe {
      * Ajoute une nouvelle chambre disponible au groupe.
      *
      * @param nom Le nom alphanumérique de la chambre à ajouter.
-     * @throws IllegalArgumentException si une chambre portant ce nom existe déjà.
+     * @throws SaisieInvalideException si une chambre portant ce nom existe déjà dans le groupe.
      */
-    public void ajouterChambre(String nom) {
+    public void ajouterChambre(String nom) throws SaisieInvalideException {
         if (chambres.contains(nom)) {
-            throw new IllegalArgumentException("La chambre \"" + nom + "\" existe déjà dans le groupe.");
+            throw new SaisieInvalideException("La chambre \"" + nom + "\" existe déjà dans le groupe.");
         }
         this.chambres.add(nom);
     }
@@ -92,27 +95,29 @@ public class Groupe {
      *
      * @param nom1 Le nom de la première personne.
      * @param nom2 Le nom de la seconde personne.
-     * @throws IllegalArgumentException si l'une des personnes n'existe pas dans le groupe ou si les deux noms désignent la même personne.
+     * @throws SaisieInvalideException si l'une des personnes n'existe pas dans le groupe, si les deux noms désignent la même personne ou si la relation existe déjà.
      */
-    public void ajouterRelationConflit(String nom1, String nom2) {
+    public void ajouterRelationConflit(String nom1, String nom2) throws SaisieInvalideException {
         // On récupère les objets Personne à partir de leur nom
         Personne p1 = personnesParNom.get(nom1);
         Personne p2 = personnesParNom.get(nom2);
 
         // Gestion des erreurs : cas où au moins l'une des deux personnes n'existe pas dans le groupe
-        if (p1 == null || p2 == null) {
-            // On lève l'Exception IllegalArgumentException
-            throw new IllegalArgumentException("Aucune personne avec le nom donné");
+        if (p1 == null) {
+            throw new SaisieInvalideException("La personne \"" + nom1 + "\" n'existe pas dans le groupe.");
+        }
+        if (p2 == null) {
+            throw new SaisieInvalideException("La personne \"" + nom2 + "\" n'existe pas dans le groupe.");
         }
 
         // Gestion des erreurs : cas où l'utilisateur essaie d'ajouter un conflit entre une personne et elle-même
         if (p1.equals(p2)) {
-            // On lève l'Exception IllegalArgumentException
-            throw new IllegalArgumentException("La même personne a été donnée");
+            throw new SaisieInvalideException("Impossible d'ajouter un conflit : la même personne (\"" + nom1 + "\") a été donnée deux fois.");
         }
 
+        // Gestion des erreurs : cas où la relation de conflit existe déjà
         if (this.grapheVoyage.get(p1).contains(p2)) {
-            throw new IllegalArgumentException("La relation de conflit entre \"" + nom1 + "\" et \"" + nom2 + "\" existe déjà.");
+            throw new SaisieInvalideException("La relation de conflit entre \"" + nom1 + "\" et \"" + nom2 + "\" existe déjà.");
         }
 
         // La relation "ne s'aiment pas" est symétrique (graphe non orienté) :
@@ -169,8 +174,7 @@ public class Groupe {
     public Set<Personne> getVoisinsConflit(Personne personne) {
         // Gestion des erreurs : cas où la personne n'est pas présente dans le graphe du groupe
         if (!grapheVoyage.containsKey(personne)) {
-            // On lève l'Exception IllegalArgumentException
-            throw new IllegalArgumentException("Cette personne n'est pas dans le groupe");
+            throw new IllegalArgumentException("Cette personne n'est pas dans le groupe.");
         }
 
         // On renvoie une copie du Set afin d'empêcher toute modification directe du graphe interne depuis l'extérieur
@@ -195,7 +199,6 @@ public class Groupe {
     public int getNbChambres() {
         return this.chambres.size();
     }
-
 
     /**
      * Retourne une copie de l'ensemble des chambres du groupe dans leur ordre d'ajout.

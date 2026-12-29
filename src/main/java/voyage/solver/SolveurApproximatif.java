@@ -18,6 +18,9 @@ public class SolveurApproximatif implements Solveur {
     private final int k;
     private final Random random;
 
+    /**
+     * Construit le solveur avec le nombre d'itérations par défaut (1000).
+     */
     public SolveurApproximatif() {
         this(K);
     }

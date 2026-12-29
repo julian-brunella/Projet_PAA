@@ -1,4 +1,4 @@
-package main.java.voyage.ui;
+package main.java.voyage.gui;
 
 import javafx.event.ActionEvent;
 import javafx.event.EventHandler;

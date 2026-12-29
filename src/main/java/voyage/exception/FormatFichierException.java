@@ -5,6 +5,7 @@ package main.java.voyage.exception;
  */
 
 public class FormatFichierException extends Exception {
+    /** Numéro de la ligne où l'erreur est survenue, ou -1 pour une erreur globale. */
     private final int numeroLigne;
 
     /**
@@ -18,6 +19,11 @@ public class FormatFichierException extends Exception {
         this.numeroLigne = numeroLigne;
     }
 
+    /**
+     * Retourne le numéro de la ligne où l'erreur est survenue, ou -1 pour une erreur globale.
+     *
+     * @return Le numéro de ligne de l'erreur.
+     */
     public int getNumeroLigne() {
         return numeroLigne;
     }

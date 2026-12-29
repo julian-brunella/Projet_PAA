@@ -1,4 +1,4 @@
-package main.java.voyage.ui;
+package main.java.voyage.gui;
 
 import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
@@ -150,7 +150,7 @@ public class VoyagePane extends BorderPane {
      * Met à jour la zone de texte de l'affectation et le label affichant le coût courant.
      */
     private void mettreAJourAffichage() {
-        zoneAffectation.setText(affectation.afficher());
+        zoneAffectation.setText(affectation.toString());
         labelCout.setText("Nombre de jaloux : " + affectation.calculerCout());
     }
 

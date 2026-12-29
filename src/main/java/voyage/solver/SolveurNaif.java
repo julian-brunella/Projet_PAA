@@ -18,6 +18,12 @@ import java.util.Set;
 public class SolveurNaif implements Solveur {
 
     /**
+     * Constructeur par défaut de SolveurNaif.
+     */
+    public SolveurNaif() {
+    }
+
+    /**
      * Résout de manière naïve (non-optimale) le problème d'attribution des chambres.
      *
      * @param groupe L'instance du groupe de personnes dans le problème.

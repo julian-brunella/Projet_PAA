@@ -1,0 +1,31 @@
+personne(Julian).
+personne(Leonard).
+personne(Bachar).
+personne(Ines).
+personne(Jules).
+personne(Lea).
+personne(Theo).
+chambre(Suite1).
+chambre(Suite2).
+chambre(Balcon).
+chambre(Jardin).
+chambre(Cour).
+chambre(Nord).
+chambre(SousSol).
+deteste(Julian, Leonard).
+deteste(Julian, Bachar).
+deteste(Julian, Jules).
+deteste(Julian, Lea).
+deteste(Julian, Theo).
+deteste(Leonard, Bachar).
+deteste(Leonard, Lea).
+deteste(Leonard, Theo).
+deteste(Bachar, Ines).
+deteste(Ines, Theo).
+preferences(Julian, Balcon, Suite2, Suite1, Jardin, Cour, SousSol, Nord).
+preferences(Leonard, Suite2, Balcon, Suite1, Cour, Jardin, SousSol, Nord).
+preferences(Bachar, Suite2, Suite1, Balcon, Cour, Jardin, SousSol, Nord).
+preferences(Ines, Balcon, Suite1, Suite2, Cour, Jardin, SousSol, Nord).
+preferences(Jules, Suite1, Balcon, Suite2, Jardin, Cour, SousSol, Nord).
+preferences(Lea, Suite1, Balcon, Suite2, Cour, Jardin, Nord, SousSol).
+preferences(Theo, Suite2, Suite1, Balcon, Jardin, Cour, SousSol, Nord).

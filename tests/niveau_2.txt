@@ -1,0 +1,18 @@
+personne(Julian).
+personne(Leonard).
+personne(Bachar).
+personne(Noah).
+personne(Emma).
+chambre(Soleil).
+chambre(Mer).
+chambre(Montagne).
+chambre(Foret).
+chambre(Lac).
+deteste(Julian, Bachar).
+deteste(Leonard, Noah).
+deteste(Bachar, Emma).
+preferences(Julian, Soleil, Mer, Foret, Lac, Montagne).
+preferences(Leonard, Soleil, Foret, Lac, Montagne, Mer).
+preferences(Bachar, Soleil, Mer, Montagne, Foret, Lac).
+preferences(Noah, Foret, Mer, Lac, Montagne, Soleil).
+preferences(Emma, Mer, Lac, Montagne, Soleil, Foret).

@@ -11,15 +11,15 @@ import java.util.Set;
 /**
  * Représente une solution au problème : l'affectation d'une chambre à chaque participant.
  * Cette classe permet de simuler la répartition, de modifier les attributions et de calculer le coût (c'est-à-dire le nombre de personnes jalouses).
- *
+ * <p>
  * Liste des méthodes :
  * <ul>
  *   <li> attribuerChambre : Associe une chambre spécifique à une personne.</li>
  *   <li> echangerChambres : Permute les chambres actuellement attribuées à deux personnes distinctes.</li>
  *   <li> estJalouse : Vérifie si une personne donnée est jalouse d'un de ses voisins de conflit.</li>
  *   <li> calculerCout : Compte le nombre total de personnes jalouses (le coût de l'affectation).</li>
- *   <li> afficher : Génère l'affichage textuel de l'affectation sous le format "A:2", "B:1", "C:3"...</li>
- *   <li>getChambre : Renvoie le nom de la chambre attribuée à une personne donnée.</li>
+ *   <li> toString : Génère la représentation textuelle de l'affectation sous le format "A:2", "B:1", "C:3"...</li>
+ *   <li> getChambre : Renvoie le nom de la chambre attribuée à une personne donnée.</li>
  * </ul>
  */
 public class Affectation {
@@ -168,7 +168,7 @@ public class Affectation {
      *
      * @return Une chaîne de caractères formatée (ex: "A:2\nB:1\nC:3").
      */
-    public String afficher() {
+    public String toString() {
         // StringBuilder car on fait une boucle où l'on modifie plein de fois la chaîne de caractères.
         // On évite ainsi de recréer un String à chaque tour de boucle.
         StringBuilder sb = new StringBuilder();

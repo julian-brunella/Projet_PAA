@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"main.java.voyage"},{"l":"main.java.voyage.exception"},{"l":"main.java.voyage.gui"},{"l":"main.java.voyage.io"},{"l":"main.java.voyage.model"},{"l":"main.java.voyage.solver"},{"l":"main.java.voyage.ui"}];updateSearchResults();

@@ -1,7 +1,7 @@
-personne(Alice).
-personne(Bob).
-personne(Alice).
+personne(Julian).
+personne(Leonard).
+personne(Julian).
 chambre(C1).
 chambre(C2).
-preferences(Alice, C1, C2).
-preferences(Bob, C2, C1).
+preferences(Julian, C1, C2).
+preferences(Leonard, C2, C1).

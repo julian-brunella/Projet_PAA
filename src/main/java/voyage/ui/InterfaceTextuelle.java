@@ -17,9 +17,8 @@ import java.io.IOException;
 /**
  * Interface en ligne de commande depuis le terminal permettant à l'utilisateur de :
  * <ul>
- *   <li>Configurer le groupe (ex donner le nombre de participants, les relations etc)
- *   <li> Visualiser le groupe en affichant les personnes, relations et chambres
- *   <li> Modifier les chambres affectées aux participants et leurs relations.
+ *   <li>Configurer manuellement un groupe (participants, relations et préférences) et modifier les affectations (Partie 1).</li>
+ *   <li>Afficher l'affectation d'un groupe chargé depuis un fichier texte, lancer la résolution automatique et sauvegarder la solution (Partie 2).</li>
  * </ul>
  */
 
@@ -29,9 +28,15 @@ public class InterfaceTextuelle {
     private Affectation affectation;
     private String cheminFichierEntree;
 
+    /**
+     * Constructeur de l'interface textuelle.
+     * Initialise le lecteur d'entrée standard pour récupérer les saisies de l'utilisateur dans le terminal.
+     */
     public InterfaceTextuelle() {
         this.scanner = new Scanner(System.in);
     }
+
+
 
     /**
      * Lance l'interface textuelle sur le terminal
@@ -144,7 +149,7 @@ public class InterfaceTextuelle {
         try {
             groupe.ajouterRelationConflit(nom1, nom2);
             System.out.println("Relation de conflit ajoutée (" + nom1 + " et " + nom2 + ").");
-        } catch (IllegalArgumentException e) {
+        } catch (SaisieInvalideException e) {
             System.out.println("Erreur: " + e.getMessage());
         }
     }
@@ -235,12 +240,12 @@ public class InterfaceTextuelle {
      * Echange les chambres de 2 personnes
      */
     private void gererEchangeChambres() {
-        System.out.println("Entrez les noms des deux personnes à echanger séparés par un espace (ex: A B): ");
+        System.out.println("Entrez les noms des deux personnes à échanger séparés par un espace (ex: A B): ");
         String ligne = scanner.nextLine().trim();
         String[] tokens = ligne.split("\\s+");
 
         if (tokens.length != 2) {
-            System.out.println("Erreur, Veuillez entrez les 2 personnes comme dans l'exemple.");
+            System.out.println("Erreur, veuillez entrez les 2 personnes comme dans l'exemple.");
             return;
         }
         String nom1 = tokens[0].toUpperCase();
@@ -259,9 +264,8 @@ public class InterfaceTextuelle {
      */
     private void afficherAffectationCourante() {
         System.out.println("Affectation :");
-        System.out.println(affectation.afficher());
+        System.out.println(affectation);
     }
-
 
     /**
      * Menu principal de la Partie 2 proposant exactement les 4 options demandées.
