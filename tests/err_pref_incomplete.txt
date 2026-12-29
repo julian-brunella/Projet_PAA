@@ -1,0 +1,10 @@
+personne(Alice).
+personne(Bob).
+personne(Chloe).
+chambre(C1).
+chambre(C2).
+chambre(C3).
+deteste(Alice, Bob).
+preferences(Alice, C1, C2, C3).
+preferences(Bob, C1, C2).
+preferences(Chloe, C3, C2, C1).

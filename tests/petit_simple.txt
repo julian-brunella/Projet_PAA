@@ -1,0 +1,18 @@
+personne(Alice).
+personne(Bob).
+personne(Chloe).
+personne(David).
+personne(Emma).
+chambre(Soleil).
+chambre(Mer).
+chambre(Montagne).
+chambre(Foret).
+chambre(Lac).
+deteste(Alice, Chloe).
+deteste(Bob, David).
+deteste(Chloe, Emma).
+preferences(Alice, Soleil, Mer, Foret, Lac, Montagne).
+preferences(Bob, Soleil, Foret, Lac, Montagne, Mer).
+preferences(Chloe, Soleil, Mer, Montagne, Foret, Lac).
+preferences(David, Foret, Mer, Lac, Montagne, Soleil).
+preferences(Emma, Mer, Lac, Montagne, Soleil, Foret).

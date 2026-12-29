@@ -1,0 +1,77 @@
+personne(Pers1).
+personne(Pers2).
+personne(Pers3).
+personne(Pers4).
+personne(Pers5).
+personne(Pers6).
+personne(Pers7).
+personne(Pers8).
+personne(Pers9).
+personne(Pers10).
+personne(Pers11).
+personne(Pers12).
+personne(Pers13).
+personne(Pers14).
+personne(Pers15).
+chambre(Chambre1).
+chambre(Chambre2).
+chambre(Chambre3).
+chambre(Chambre4).
+chambre(Chambre5).
+chambre(Chambre6).
+chambre(Chambre7).
+chambre(Chambre8).
+chambre(Chambre9).
+chambre(Chambre10).
+chambre(Chambre11).
+chambre(Chambre12).
+chambre(Chambre13).
+chambre(Chambre14).
+chambre(Chambre15).
+deteste(Pers1, Pers9).
+deteste(Pers1, Pers12).
+deteste(Pers2, Pers4).
+deteste(Pers2, Pers6).
+deteste(Pers2, Pers7).
+deteste(Pers2, Pers9).
+deteste(Pers2, Pers10).
+deteste(Pers2, Pers12).
+deteste(Pers3, Pers6).
+deteste(Pers3, Pers7).
+deteste(Pers4, Pers6).
+deteste(Pers4, Pers9).
+deteste(Pers4, Pers10).
+deteste(Pers5, Pers10).
+deteste(Pers5, Pers11).
+deteste(Pers5, Pers14).
+deteste(Pers5, Pers15).
+deteste(Pers6, Pers9).
+deteste(Pers6, Pers10).
+deteste(Pers6, Pers13).
+deteste(Pers6, Pers15).
+deteste(Pers7, Pers8).
+deteste(Pers7, Pers10).
+deteste(Pers7, Pers12).
+deteste(Pers7, Pers13).
+deteste(Pers7, Pers15).
+deteste(Pers8, Pers11).
+deteste(Pers10, Pers14).
+deteste(Pers11, Pers13).
+deteste(Pers11, Pers14).
+deteste(Pers12, Pers15).
+deteste(Pers14, Pers15).
+preferences(Pers1, Chambre5, Chambre3, Chambre2, Chambre1, Chambre4, Chambre10, Chambre7, Chambre15, Chambre6, Chambre9, Chambre14, Chambre12, Chambre8, Chambre13, Chambre11).
+preferences(Pers2, Chambre2, Chambre1, Chambre5, Chambre11, Chambre3, Chambre9, Chambre12, Chambre6, Chambre10, Chambre8, Chambre13, Chambre4, Chambre7, Chambre14, Chambre15).
+preferences(Pers3, Chambre4, Chambre3, Chambre11, Chambre5, Chambre1, Chambre8, Chambre13, Chambre7, Chambre10, Chambre9, Chambre6, Chambre14, Chambre2, Chambre12, Chambre15).
+preferences(Pers4, Chambre3, Chambre4, Chambre1, Chambre2, Chambre5, Chambre7, Chambre6, Chambre14, Chambre8, Chambre10, Chambre13, Chambre15, Chambre9, Chambre12, Chambre11).
+preferences(Pers5, Chambre4, Chambre11, Chambre1, Chambre2, Chambre5, Chambre12, Chambre7, Chambre9, Chambre8, Chambre10, Chambre3, Chambre15, Chambre13, Chambre6, Chambre14).
+preferences(Pers6, Chambre14, Chambre3, Chambre5, Chambre6, Chambre2, Chambre1, Chambre8, Chambre10, Chambre9, Chambre12, Chambre7, Chambre11, Chambre4, Chambre15, Chambre13).
+preferences(Pers7, Chambre4, Chambre14, Chambre6, Chambre3, Chambre1, Chambre5, Chambre7, Chambre9, Chambre2, Chambre10, Chambre8, Chambre15, Chambre13, Chambre11, Chambre12).
+preferences(Pers8, Chambre6, Chambre3, Chambre5, Chambre1, Chambre14, Chambre8, Chambre11, Chambre2, Chambre9, Chambre10, Chambre13, Chambre15, Chambre4, Chambre12, Chambre7).
+preferences(Pers9, Chambre1, Chambre3, Chambre9, Chambre2, Chambre14, Chambre6, Chambre8, Chambre4, Chambre10, Chambre15, Chambre5, Chambre7, Chambre11, Chambre12, Chambre13).
+preferences(Pers10, Chambre1, Chambre14, Chambre3, Chambre5, Chambre4, Chambre2, Chambre9, Chambre7, Chambre11, Chambre8, Chambre6, Chambre15, Chambre10, Chambre12, Chambre13).
+preferences(Pers11, Chambre9, Chambre1, Chambre13, Chambre3, Chambre4, Chambre7, Chambre6, Chambre2, Chambre8, Chambre5, Chambre15, Chambre11, Chambre12, Chambre14, Chambre10).
+preferences(Pers12, Chambre5, Chambre1, Chambre10, Chambre3, Chambre4, Chambre6, Chambre2, Chambre7, Chambre13, Chambre8, Chambre9, Chambre12, Chambre14, Chambre11, Chambre15).
+preferences(Pers13, Chambre14, Chambre1, Chambre4, Chambre3, Chambre2, Chambre7, Chambre9, Chambre6, Chambre8, Chambre10, Chambre12, Chambre15, Chambre11, Chambre13, Chambre5).
+preferences(Pers14, Chambre12, Chambre4, Chambre1, Chambre2, Chambre5, Chambre10, Chambre9, Chambre6, Chambre7, Chambre8, Chambre3, Chambre13, Chambre11, Chambre14, Chambre15).
+preferences(Pers15, Chambre4, Chambre1, Chambre2, Chambre12, Chambre6, Chambre13, Chambre9, Chambre10, Chambre7, Chambre11, Chambre8, Chambre5, Chambre14, Chambre3, Chambre15).

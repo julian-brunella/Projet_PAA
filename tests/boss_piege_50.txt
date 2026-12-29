@@ -1,0 +1,1075 @@
+personne(P1).
+personne(P2).
+personne(P3).
+personne(P4).
+personne(P5).
+personne(P6).
+personne(P7).
+personne(P8).
+personne(P9).
+personne(P10).
+personne(P11).
+personne(P12).
+personne(P13).
+personne(P14).
+personne(P15).
+personne(P16).
+personne(P17).
+personne(P18).
+personne(P19).
+personne(P20).
+personne(P21).
+personne(P22).
+personne(P23).
+personne(P24).
+personne(P25).
+personne(P26).
+personne(P27).
+personne(P28).
+personne(P29).
+personne(P30).
+personne(P31).
+personne(P32).
+personne(P33).
+personne(P34).
+personne(P35).
+personne(P36).
+personne(P37).
+personne(P38).
+personne(P39).
+personne(P40).
+personne(P41).
+personne(P42).
+personne(P43).
+personne(P44).
+personne(P45).
+personne(P46).
+personne(P47).
+personne(P48).
+personne(P49).
+personne(P50).
+chambre(C1).
+chambre(C2).
+chambre(C3).
+chambre(C4).
+chambre(C5).
+chambre(C6).
+chambre(C7).
+chambre(C8).
+chambre(C9).
+chambre(C10).
+chambre(C11).
+chambre(C12).
+chambre(C13).
+chambre(C14).
+chambre(C15).
+chambre(C16).
+chambre(C17).
+chambre(C18).
+chambre(C19).
+chambre(C20).
+chambre(C21).
+chambre(C22).
+chambre(C23).
+chambre(C24).
+chambre(C25).
+chambre(C26).
+chambre(C27).
+chambre(C28).
+chambre(C29).
+chambre(C30).
+chambre(C31).
+chambre(C32).
+chambre(C33).
+chambre(C34).
+chambre(C35).
+chambre(C36).
+chambre(C37).
+chambre(C38).
+chambre(C39).
+chambre(C40).
+chambre(C41).
+chambre(C42).
+chambre(C43).
+chambre(C44).
+chambre(C45).
+chambre(C46).
+chambre(C47).
+chambre(C48).
+chambre(C49).
+chambre(C50).
+deteste(P1, P2).
+deteste(P1, P3).
+deteste(P1, P5).
+deteste(P1, P6).
+deteste(P1, P8).
+deteste(P1, P9).
+deteste(P1, P10).
+deteste(P1, P11).
+deteste(P1, P12).
+deteste(P1, P13).
+deteste(P1, P15).
+deteste(P1, P17).
+deteste(P1, P18).
+deteste(P1, P19).
+deteste(P1, P20).
+deteste(P1, P21).
+deteste(P1, P22).
+deteste(P1, P23).
+deteste(P1, P24).
+deteste(P1, P25).
+deteste(P1, P26).
+deteste(P1, P27).
+deteste(P1, P28).
+deteste(P1, P29).
+deteste(P1, P30).
+deteste(P1, P31).
+deteste(P1, P32).
+deteste(P1, P34).
+deteste(P1, P35).
+deteste(P1, P36).
+deteste(P1, P37).
+deteste(P1, P38).
+deteste(P1, P39).
+deteste(P1, P40).
+deteste(P1, P43).
+deteste(P1, P45).
+deteste(P1, P46).
+deteste(P1, P47).
+deteste(P1, P48).
+deteste(P1, P49).
+deteste(P2, P3).
+deteste(P2, P4).
+deteste(P2, P5).
+deteste(P2, P6).
+deteste(P2, P7).
+deteste(P2, P8).
+deteste(P2, P9).
+deteste(P2, P10).
+deteste(P2, P12).
+deteste(P2, P13).
+deteste(P2, P15).
+deteste(P2, P16).
+deteste(P2, P17).
+deteste(P2, P18).
+deteste(P2, P19).
+deteste(P2, P22).
+deteste(P2, P23).
+deteste(P2, P24).
+deteste(P2, P25).
+deteste(P2, P27).
+deteste(P2, P30).
+deteste(P2, P31).
+deteste(P2, P32).
+deteste(P2, P34).
+deteste(P2, P35).
+deteste(P2, P36).
+deteste(P2, P37).
+deteste(P2, P38).
+deteste(P2, P41).
+deteste(P2, P42).
+deteste(P2, P43).
+deteste(P2, P44).
+deteste(P2, P45).
+deteste(P2, P46).
+deteste(P2, P47).
+deteste(P2, P48).
+deteste(P2, P49).
+deteste(P2, P50).
+deteste(P3, P4).
+deteste(P3, P5).
+deteste(P3, P6).
+deteste(P3, P7).
+deteste(P3, P8).
+deteste(P3, P10).
+deteste(P3, P11).
+deteste(P3, P12).
+deteste(P3, P13).
+deteste(P3, P14).
+deteste(P3, P16).
+deteste(P3, P17).
+deteste(P3, P19).
+deteste(P3, P21).
+deteste(P3, P22).
+deteste(P3, P23).
+deteste(P3, P24).
+deteste(P3, P25).
+deteste(P3, P26).
+deteste(P3, P28).
+deteste(P3, P30).
+deteste(P3, P31).
+deteste(P3, P32).
+deteste(P3, P33).
+deteste(P3, P34).
+deteste(P3, P35).
+deteste(P3, P38).
+deteste(P3, P39).
+deteste(P3, P40).
+deteste(P3, P41).
+deteste(P3, P43).
+deteste(P3, P45).
+deteste(P3, P47).
+deteste(P3, P48).
+deteste(P3, P49).
+deteste(P3, P50).
+deteste(P4, P5).
+deteste(P4, P7).
+deteste(P4, P8).
+deteste(P4, P10).
+deteste(P4, P13).
+deteste(P4, P14).
+deteste(P4, P15).
+deteste(P4, P16).
+deteste(P4, P17).
+deteste(P4, P18).
+deteste(P4, P19).
+deteste(P4, P20).
+deteste(P4, P22).
+deteste(P4, P23).
+deteste(P4, P24).
+deteste(P4, P25).
+deteste(P4, P26).
+deteste(P4, P27).
+deteste(P4, P28).
+deteste(P4, P29).
+deteste(P4, P30).
+deteste(P4, P31).
+deteste(P4, P33).
+deteste(P4, P34).
+deteste(P4, P35).
+deteste(P4, P37).
+deteste(P4, P38).
+deteste(P4, P39).
+deteste(P4, P40).
+deteste(P4, P41).
+deteste(P4, P42).
+deteste(P4, P43).
+deteste(P4, P44).
+deteste(P4, P45).
+deteste(P4, P46).
+deteste(P4, P47).
+deteste(P4, P48).
+deteste(P4, P49).
+deteste(P5, P6).
+deteste(P5, P7).
+deteste(P5, P8).
+deteste(P5, P9).
+deteste(P5, P10).
+deteste(P5, P11).
+deteste(P5, P12).
+deteste(P5, P13).
+deteste(P5, P14).
+deteste(P5, P15).
+deteste(P5, P19).
+deteste(P5, P20).
+deteste(P5, P21).
+deteste(P5, P23).
+deteste(P5, P26).
+deteste(P5, P27).
+deteste(P5, P30).
+deteste(P5, P31).
+deteste(P5, P32).
+deteste(P5, P33).
+deteste(P5, P34).
+deteste(P5, P35).
+deteste(P5, P37).
+deteste(P5, P38).
+deteste(P5, P39).
+deteste(P5, P40).
+deteste(P5, P41).
+deteste(P5, P44).
+deteste(P5, P46).
+deteste(P5, P47).
+deteste(P5, P48).
+deteste(P5, P49).
+deteste(P5, P50).
+deteste(P6, P8).
+deteste(P6, P9).
+deteste(P6, P10).
+deteste(P6, P11).
+deteste(P6, P13).
+deteste(P6, P14).
+deteste(P6, P16).
+deteste(P6, P17).
+deteste(P6, P19).
+deteste(P6, P20).
+deteste(P6, P21).
+deteste(P6, P22).
+deteste(P6, P23).
+deteste(P6, P24).
+deteste(P6, P25).
+deteste(P6, P26).
+deteste(P6, P27).
+deteste(P6, P31).
+deteste(P6, P32).
+deteste(P6, P33).
+deteste(P6, P34).
+deteste(P6, P35).
+deteste(P6, P39).
+deteste(P6, P40).
+deteste(P6, P41).
+deteste(P6, P42).
+deteste(P6, P43).
+deteste(P6, P44).
+deteste(P6, P46).
+deteste(P6, P47).
+deteste(P6, P48).
+deteste(P6, P49).
+deteste(P6, P50).
+deteste(P7, P8).
+deteste(P7, P9).
+deteste(P7, P10).
+deteste(P7, P12).
+deteste(P7, P13).
+deteste(P7, P14).
+deteste(P7, P15).
+deteste(P7, P17).
+deteste(P7, P18).
+deteste(P7, P19).
+deteste(P7, P20).
+deteste(P7, P21).
+deteste(P7, P22).
+deteste(P7, P23).
+deteste(P7, P25).
+deteste(P7, P26).
+deteste(P7, P27).
+deteste(P7, P28).
+deteste(P7, P30).
+deteste(P7, P31).
+deteste(P7, P32).
+deteste(P7, P33).
+deteste(P7, P34).
+deteste(P7, P35).
+deteste(P7, P37).
+deteste(P7, P38).
+deteste(P7, P39).
+deteste(P7, P40).
+deteste(P7, P41).
+deteste(P7, P42).
+deteste(P7, P43).
+deteste(P7, P44).
+deteste(P7, P45).
+deteste(P7, P46).
+deteste(P7, P48).
+deteste(P7, P49).
+deteste(P8, P9).
+deteste(P8, P10).
+deteste(P8, P11).
+deteste(P8, P14).
+deteste(P8, P15).
+deteste(P8, P16).
+deteste(P8, P17).
+deteste(P8, P19).
+deteste(P8, P20).
+deteste(P8, P23).
+deteste(P8, P24).
+deteste(P8, P25).
+deteste(P8, P27).
+deteste(P8, P28).
+deteste(P8, P30).
+deteste(P8, P31).
+deteste(P8, P32).
+deteste(P8, P33).
+deteste(P8, P34).
+deteste(P8, P35).
+deteste(P8, P36).
+deteste(P8, P37).
+deteste(P8, P38).
+deteste(P8, P39).
+deteste(P8, P43).
+deteste(P8, P44).
+deteste(P8, P45).
+deteste(P8, P46).
+deteste(P8, P48).
+deteste(P9, P10).
+deteste(P9, P11).
+deteste(P9, P12).
+deteste(P9, P13).
+deteste(P9, P14).
+deteste(P9, P17).
+deteste(P9, P20).
+deteste(P9, P22).
+deteste(P9, P23).
+deteste(P9, P24).
+deteste(P9, P27).
+deteste(P9, P28).
+deteste(P9, P29).
+deteste(P9, P32).
+deteste(P9, P33).
+deteste(P9, P34).
+deteste(P9, P35).
+deteste(P9, P37).
+deteste(P9, P38).
+deteste(P9, P39).
+deteste(P9, P40).
+deteste(P9, P41).
+deteste(P9, P42).
+deteste(P9, P43).
+deteste(P9, P44).
+deteste(P9, P46).
+deteste(P9, P47).
+deteste(P9, P48).
+deteste(P9, P49).
+deteste(P10, P11).
+deteste(P10, P12).
+deteste(P10, P14).
+deteste(P10, P15).
+deteste(P10, P16).
+deteste(P10, P18).
+deteste(P10, P19).
+deteste(P10, P20).
+deteste(P10, P21).
+deteste(P10, P22).
+deteste(P10, P23).
+deteste(P10, P24).
+deteste(P10, P25).
+deteste(P10, P26).
+deteste(P10, P27).
+deteste(P10, P28).
+deteste(P10, P29).
+deteste(P10, P31).
+deteste(P10, P32).
+deteste(P10, P34).
+deteste(P10, P35).
+deteste(P10, P36).
+deteste(P10, P37).
+deteste(P10, P38).
+deteste(P10, P39).
+deteste(P10, P40).
+deteste(P10, P41).
+deteste(P10, P42).
+deteste(P10, P44).
+deteste(P10, P45).
+deteste(P10, P47).
+deteste(P10, P48).
+deteste(P10, P49).
+deteste(P11, P12).
+deteste(P11, P13).
+deteste(P11, P14).
+deteste(P11, P15).
+deteste(P11, P16).
+deteste(P11, P17).
+deteste(P11, P19).
+deteste(P11, P23).
+deteste(P11, P24).
+deteste(P11, P26).
+deteste(P11, P27).
+deteste(P11, P28).
+deteste(P11, P29).
+deteste(P11, P30).
+deteste(P11, P32).
+deteste(P11, P33).
+deteste(P11, P34).
+deteste(P11, P37).
+deteste(P11, P38).
+deteste(P11, P39).
+deteste(P11, P40).
+deteste(P11, P42).
+deteste(P11, P43).
+deteste(P11, P44).
+deteste(P11, P45).
+deteste(P11, P46).
+deteste(P11, P49).
+deteste(P11, P50).
+deteste(P12, P13).
+deteste(P12, P16).
+deteste(P12, P17).
+deteste(P12, P19).
+deteste(P12, P20).
+deteste(P12, P23).
+deteste(P12, P24).
+deteste(P12, P25).
+deteste(P12, P26).
+deteste(P12, P27).
+deteste(P12, P29).
+deteste(P12, P30).
+deteste(P12, P31).
+deteste(P12, P32).
+deteste(P12, P33).
+deteste(P12, P34).
+deteste(P12, P36).
+deteste(P12, P37).
+deteste(P12, P38).
+deteste(P12, P39).
+deteste(P12, P40).
+deteste(P12, P42).
+deteste(P12, P43).
+deteste(P12, P44).
+deteste(P12, P45).
+deteste(P12, P46).
+deteste(P12, P47).
+deteste(P12, P48).
+deteste(P12, P49).
+deteste(P12, P50).
+deteste(P13, P14).
+deteste(P13, P15).
+deteste(P13, P16).
+deteste(P13, P17).
+deteste(P13, P19).
+deteste(P13, P20).
+deteste(P13, P21).
+deteste(P13, P22).
+deteste(P13, P23).
+deteste(P13, P25).
+deteste(P13, P26).
+deteste(P13, P27).
+deteste(P13, P28).
+deteste(P13, P29).
+deteste(P13, P31).
+deteste(P13, P32).
+deteste(P13, P33).
+deteste(P13, P35).
+deteste(P13, P36).
+deteste(P13, P37).
+deteste(P13, P40).
+deteste(P13, P42).
+deteste(P13, P43).
+deteste(P13, P45).
+deteste(P13, P46).
+deteste(P13, P48).
+deteste(P13, P49).
+deteste(P13, P50).
+deteste(P14, P15).
+deteste(P14, P16).
+deteste(P14, P17).
+deteste(P14, P18).
+deteste(P14, P19).
+deteste(P14, P21).
+deteste(P14, P23).
+deteste(P14, P24).
+deteste(P14, P25).
+deteste(P14, P26).
+deteste(P14, P27).
+deteste(P14, P28).
+deteste(P14, P29).
+deteste(P14, P31).
+deteste(P14, P34).
+deteste(P14, P36).
+deteste(P14, P37).
+deteste(P14, P38).
+deteste(P14, P39).
+deteste(P14, P40).
+deteste(P14, P41).
+deteste(P14, P42).
+deteste(P14, P44).
+deteste(P14, P45).
+deteste(P14, P46).
+deteste(P14, P47).
+deteste(P14, P48).
+deteste(P14, P49).
+deteste(P15, P16).
+deteste(P15, P17).
+deteste(P15, P19).
+deteste(P15, P20).
+deteste(P15, P21).
+deteste(P15, P22).
+deteste(P15, P23).
+deteste(P15, P24).
+deteste(P15, P25).
+deteste(P15, P26).
+deteste(P15, P28).
+deteste(P15, P29).
+deteste(P15, P31).
+deteste(P15, P33).
+deteste(P15, P35).
+deteste(P15, P36).
+deteste(P15, P37).
+deteste(P15, P38).
+deteste(P15, P39).
+deteste(P15, P40).
+deteste(P15, P45).
+deteste(P15, P46).
+deteste(P15, P47).
+deteste(P15, P48).
+deteste(P15, P49).
+deteste(P15, P50).
+deteste(P16, P17).
+deteste(P16, P18).
+deteste(P16, P20).
+deteste(P16, P23).
+deteste(P16, P24).
+deteste(P16, P27).
+deteste(P16, P28).
+deteste(P16, P31).
+deteste(P16, P32).
+deteste(P16, P35).
+deteste(P16, P36).
+deteste(P16, P38).
+deteste(P16, P40).
+deteste(P16, P41).
+deteste(P16, P42).
+deteste(P16, P43).
+deteste(P16, P44).
+deteste(P16, P45).
+deteste(P16, P47).
+deteste(P16, P48).
+deteste(P16, P49).
+deteste(P17, P18).
+deteste(P17, P19).
+deteste(P17, P23).
+deteste(P17, P25).
+deteste(P17, P26).
+deteste(P17, P27).
+deteste(P17, P28).
+deteste(P17, P31).
+deteste(P17, P32).
+deteste(P17, P33).
+deteste(P17, P34).
+deteste(P17, P35).
+deteste(P17, P36).
+deteste(P17, P37).
+deteste(P17, P38).
+deteste(P17, P40).
+deteste(P17, P41).
+deteste(P17, P42).
+deteste(P17, P43).
+deteste(P17, P45).
+deteste(P17, P47).
+deteste(P17, P48).
+deteste(P17, P49).
+deteste(P17, P50).
+deteste(P18, P19).
+deteste(P18, P20).
+deteste(P18, P22).
+deteste(P18, P24).
+deteste(P18, P25).
+deteste(P18, P28).
+deteste(P18, P29).
+deteste(P18, P31).
+deteste(P18, P32).
+deteste(P18, P33).
+deteste(P18, P34).
+deteste(P18, P35).
+deteste(P18, P36).
+deteste(P18, P37).
+deteste(P18, P38).
+deteste(P18, P39).
+deteste(P18, P40).
+deteste(P18, P41).
+deteste(P18, P42).
+deteste(P18, P44).
+deteste(P18, P45).
+deteste(P18, P48).
+deteste(P18, P49).
+deteste(P19, P21).
+deteste(P19, P22).
+deteste(P19, P23).
+deteste(P19, P24).
+deteste(P19, P27).
+deteste(P19, P34).
+deteste(P19, P37).
+deteste(P19, P38).
+deteste(P19, P40).
+deteste(P19, P41).
+deteste(P19, P45).
+deteste(P19, P46).
+deteste(P19, P47).
+deteste(P19, P49).
+deteste(P19, P50).
+deteste(P20, P23).
+deteste(P20, P24).
+deteste(P20, P25).
+deteste(P20, P27).
+deteste(P20, P28).
+deteste(P20, P29).
+deteste(P20, P30).
+deteste(P20, P32).
+deteste(P20, P33).
+deteste(P20, P35).
+deteste(P20, P36).
+deteste(P20, P37).
+deteste(P20, P38).
+deteste(P20, P42).
+deteste(P20, P43).
+deteste(P20, P45).
+deteste(P20, P46).
+deteste(P20, P48).
+deteste(P20, P49).
+deteste(P20, P50).
+deteste(P21, P23).
+deteste(P21, P24).
+deteste(P21, P25).
+deteste(P21, P26).
+deteste(P21, P27).
+deteste(P21, P28).
+deteste(P21, P29).
+deteste(P21, P30).
+deteste(P21, P31).
+deteste(P21, P33).
+deteste(P21, P35).
+deteste(P21, P37).
+deteste(P21, P38).
+deteste(P21, P39).
+deteste(P21, P40).
+deteste(P21, P41).
+deteste(P21, P42).
+deteste(P21, P43).
+deteste(P21, P44).
+deteste(P21, P45).
+deteste(P21, P47).
+deteste(P21, P49).
+deteste(P21, P50).
+deteste(P22, P23).
+deteste(P22, P24).
+deteste(P22, P25).
+deteste(P22, P26).
+deteste(P22, P27).
+deteste(P22, P28).
+deteste(P22, P29).
+deteste(P22, P30).
+deteste(P22, P31).
+deteste(P22, P32).
+deteste(P22, P34).
+deteste(P22, P35).
+deteste(P22, P36).
+deteste(P22, P37).
+deteste(P22, P39).
+deteste(P22, P43).
+deteste(P22, P44).
+deteste(P22, P46).
+deteste(P22, P50).
+deteste(P23, P25).
+deteste(P23, P26).
+deteste(P23, P27).
+deteste(P23, P28).
+deteste(P23, P30).
+deteste(P23, P31).
+deteste(P23, P32).
+deteste(P23, P34).
+deteste(P23, P36).
+deteste(P23, P37).
+deteste(P23, P38).
+deteste(P23, P39).
+deteste(P23, P41).
+deteste(P23, P44).
+deteste(P23, P46).
+deteste(P23, P47).
+deteste(P23, P50).
+deteste(P24, P25).
+deteste(P24, P26).
+deteste(P24, P27).
+deteste(P24, P28).
+deteste(P24, P29).
+deteste(P24, P30).
+deteste(P24, P31).
+deteste(P24, P32).
+deteste(P24, P33).
+deteste(P24, P34).
+deteste(P24, P35).
+deteste(P24, P37).
+deteste(P24, P39).
+deteste(P24, P40).
+deteste(P24, P42).
+deteste(P24, P43).
+deteste(P24, P44).
+deteste(P24, P45).
+deteste(P24, P46).
+deteste(P24, P47).
+deteste(P24, P48).
+deteste(P24, P50).
+deteste(P25, P27).
+deteste(P25, P28).
+deteste(P25, P29).
+deteste(P25, P30).
+deteste(P25, P31).
+deteste(P25, P32).
+deteste(P25, P33).
+deteste(P25, P35).
+deteste(P25, P36).
+deteste(P25, P37).
+deteste(P25, P38).
+deteste(P25, P40).
+deteste(P25, P41).
+deteste(P25, P43).
+deteste(P25, P44).
+deteste(P25, P45).
+deteste(P25, P46).
+deteste(P25, P47).
+deteste(P25, P48).
+deteste(P26, P27).
+deteste(P26, P28).
+deteste(P26, P29).
+deteste(P26, P30).
+deteste(P26, P31).
+deteste(P26, P32).
+deteste(P26, P33).
+deteste(P26, P35).
+deteste(P26, P36).
+deteste(P26, P37).
+deteste(P26, P38).
+deteste(P26, P39).
+deteste(P26, P40).
+deteste(P26, P41).
+deteste(P26, P42).
+deteste(P26, P44).
+deteste(P26, P45).
+deteste(P26, P46).
+deteste(P26, P50).
+deteste(P27, P29).
+deteste(P27, P31).
+deteste(P27, P32).
+deteste(P27, P33).
+deteste(P27, P35).
+deteste(P27, P36).
+deteste(P27, P37).
+deteste(P27, P38).
+deteste(P27, P39).
+deteste(P27, P40).
+deteste(P27, P41).
+deteste(P27, P42).
+deteste(P27, P43).
+deteste(P27, P44).
+deteste(P27, P45).
+deteste(P27, P46).
+deteste(P27, P47).
+deteste(P27, P50).
+deteste(P28, P29).
+deteste(P28, P31).
+deteste(P28, P32).
+deteste(P28, P34).
+deteste(P28, P35).
+deteste(P28, P36).
+deteste(P28, P38).
+deteste(P28, P39).
+deteste(P28, P40).
+deteste(P28, P41).
+deteste(P28, P42).
+deteste(P28, P43).
+deteste(P28, P44).
+deteste(P28, P45).
+deteste(P28, P46).
+deteste(P28, P47).
+deteste(P28, P48).
+deteste(P28, P49).
+deteste(P28, P50).
+deteste(P29, P30).
+deteste(P29, P31).
+deteste(P29, P32).
+deteste(P29, P34).
+deteste(P29, P35).
+deteste(P29, P36).
+deteste(P29, P37).
+deteste(P29, P38).
+deteste(P29, P40).
+deteste(P29, P44).
+deteste(P29, P45).
+deteste(P29, P46).
+deteste(P29, P47).
+deteste(P29, P48).
+deteste(P29, P49).
+deteste(P29, P50).
+deteste(P30, P31).
+deteste(P30, P32).
+deteste(P30, P33).
+deteste(P30, P34).
+deteste(P30, P35).
+deteste(P30, P37).
+deteste(P30, P39).
+deteste(P30, P40).
+deteste(P30, P41).
+deteste(P30, P42).
+deteste(P30, P43).
+deteste(P30, P44).
+deteste(P30, P45).
+deteste(P30, P46).
+deteste(P30, P47).
+deteste(P30, P48).
+deteste(P30, P49).
+deteste(P31, P32).
+deteste(P31, P34).
+deteste(P31, P37).
+deteste(P31, P38).
+deteste(P31, P39).
+deteste(P31, P40).
+deteste(P31, P42).
+deteste(P31, P44).
+deteste(P31, P45).
+deteste(P31, P47).
+deteste(P31, P48).
+deteste(P31, P50).
+deteste(P32, P33).
+deteste(P32, P34).
+deteste(P32, P35).
+deteste(P32, P40).
+deteste(P32, P41).
+deteste(P32, P42).
+deteste(P32, P43).
+deteste(P32, P44).
+deteste(P32, P45).
+deteste(P32, P46).
+deteste(P32, P47).
+deteste(P32, P48).
+deteste(P32, P49).
+deteste(P32, P50).
+deteste(P33, P34).
+deteste(P33, P35).
+deteste(P33, P36).
+deteste(P33, P37).
+deteste(P33, P38).
+deteste(P33, P40).
+deteste(P33, P41).
+deteste(P33, P42).
+deteste(P33, P43).
+deteste(P33, P44).
+deteste(P33, P45).
+deteste(P33, P46).
+deteste(P33, P47).
+deteste(P33, P48).
+deteste(P33, P49).
+deteste(P33, P50).
+deteste(P34, P35).
+deteste(P34, P36).
+deteste(P34, P37).
+deteste(P34, P38).
+deteste(P34, P39).
+deteste(P34, P40).
+deteste(P34, P41).
+deteste(P34, P42).
+deteste(P34, P43).
+deteste(P34, P44).
+deteste(P34, P47).
+deteste(P34, P49).
+deteste(P34, P50).
+deteste(P35, P38).
+deteste(P35, P39).
+deteste(P35, P42).
+deteste(P35, P43).
+deteste(P35, P44).
+deteste(P35, P47).
+deteste(P35, P48).
+deteste(P35, P49).
+deteste(P35, P50).
+deteste(P36, P37).
+deteste(P36, P38).
+deteste(P36, P39).
+deteste(P36, P40).
+deteste(P36, P41).
+deteste(P36, P43).
+deteste(P36, P44).
+deteste(P36, P45).
+deteste(P36, P46).
+deteste(P36, P47).
+deteste(P36, P48).
+deteste(P36, P50).
+deteste(P37, P39).
+deteste(P37, P40).
+deteste(P37, P42).
+deteste(P37, P43).
+deteste(P37, P45).
+deteste(P37, P46).
+deteste(P37, P47).
+deteste(P37, P48).
+deteste(P37, P49).
+deteste(P37, P50).
+deteste(P38, P39).
+deteste(P38, P40).
+deteste(P38, P41).
+deteste(P38, P42).
+deteste(P38, P43).
+deteste(P38, P44).
+deteste(P38, P46).
+deteste(P38, P48).
+deteste(P38, P49).
+deteste(P39, P40).
+deteste(P39, P42).
+deteste(P39, P43).
+deteste(P39, P44).
+deteste(P39, P45).
+deteste(P39, P47).
+deteste(P39, P48).
+deteste(P39, P49).
+deteste(P39, P50).
+deteste(P40, P41).
+deteste(P40, P42).
+deteste(P40, P43).
+deteste(P40, P44).
+deteste(P40, P45).
+deteste(P40, P46).
+deteste(P40, P49).
+deteste(P40, P50).
+deteste(P41, P42).
+deteste(P41, P43).
+deteste(P41, P44).
+deteste(P41, P45).
+deteste(P41, P46).
+deteste(P41, P47).
+deteste(P41, P48).
+deteste(P41, P49).
+deteste(P41, P50).
+deteste(P42, P43).
+deteste(P42, P45).
+deteste(P42, P46).
+deteste(P42, P47).
+deteste(P42, P48).
+deteste(P42, P49).
+deteste(P42, P50).
+deteste(P43, P44).
+deteste(P43, P45).
+deteste(P43, P49).
+deteste(P43, P50).
+deteste(P44, P45).
+deteste(P44, P46).
+deteste(P44, P48).
+deteste(P44, P50).
+deteste(P45, P46).
+deteste(P45, P47).
+deteste(P45, P48).
+deteste(P46, P47).
+deteste(P46, P48).
+deteste(P46, P50).
+deteste(P47, P48).
+deteste(P47, P49).
+deteste(P47, P50).
+deteste(P48, P49).
+deteste(P48, P50).
+deteste(P49, P50).
+preferences(P1, C49, C19, C36, C32, C15, C29, C40, C17, C38, C5, C10, C8, C23, C39, C22, C3, C16, C27, C33, C35, C7, C26, C43, C2, C9, C45, C48, C46, C14, C25, C34, C47, C31, C12, C4, C20, C11, C44, C41, C50, C21, C42, C6, C37, C24, C28, C13, C1, C30, C18).
+preferences(P2, C10, C3, C35, C7, C46, C32, C14, C15, C47, C50, C23, C49, C8, C39, C22, C16, C27, C33, C19, C26, C36, C43, C2, C9, C45, C48, C25, C34, C31, C12, C4, C20, C29, C11, C44, C41, C21, C42, C6, C37, C40, C24, C17, C28, C13, C38, C5, C1, C30, C18).
+preferences(P3, C22, C33, C35, C19, C7, C36, C45, C48, C20, C1, C30, C28, C10, C49, C8, C23, C39, C3, C16, C27, C26, C43, C2, C9, C46, C32, C14, C25, C34, C15, C47, C31, C12, C4, C29, C11, C44, C41, C50, C21, C42, C6, C37, C40, C24, C17, C13, C38, C5, C18).
+preferences(P4, C3, C43, C45, C14, C25, C12, C17, C5, C1, C49, C10, C8, C23, C39, C22, C16, C27, C33, C35, C19, C7, C26, C36, C2, C9, C48, C46, C32, C34, C15, C47, C31, C4, C20, C29, C11, C44, C41, C50, C21, C42, C6, C37, C40, C24, C28, C13, C38, C30, C18).
+preferences(P5, C8, C7, C36, C31, C4, C20, C29, C11, C41, C50, C6, C1, C39, C10, C49, C23, C22, C3, C16, C27, C33, C35, C19, C26, C43, C2, C9, C45, C48, C46, C32, C14, C25, C34, C15, C47, C12, C44, C21, C42, C37, C40, C24, C17, C28, C13, C38, C5, C30, C18).
+preferences(P6, C49, C8, C22, C27, C33, C7, C43, C20, C50, C42, C38, C1, C25, C10, C23, C39, C3, C16, C35, C19, C26, C36, C2, C9, C45, C48, C46, C32, C14, C34, C15, C47, C31, C12, C4, C29, C11, C44, C41, C21, C6, C37, C40, C24, C17, C28, C13, C5, C30, C18).
+preferences(P7, C16, C7, C14, C25, C29, C11, C17, C5, C1, C38, C10, C49, C8, C23, C39, C22, C3, C27, C33, C35, C19, C26, C36, C43, C2, C9, C45, C48, C46, C32, C34, C15, C47, C31, C12, C4, C20, C44, C41, C50, C21, C42, C6, C37, C40, C24, C28, C13, C30, C18).
+preferences(P8, C3, C16, C7, C36, C43, C46, C34, C47, C4, C20, C21, C40, C17, C37, C10, C49, C8, C23, C39, C22, C27, C33, C35, C19, C26, C2, C9, C45, C48, C32, C14, C25, C15, C31, C12, C29, C11, C44, C41, C50, C42, C6, C24, C28, C13, C38, C5, C1, C30, C18).
+preferences(P9, C49, C8, C22, C3, C27, C26, C9, C46, C20, C29, C6, C17, C28, C1, C45, C10, C23, C39, C16, C33, C35, C19, C7, C36, C43, C2, C48, C32, C14, C25, C34, C15, C47, C31, C12, C4, C11, C44, C41, C50, C21, C42, C37, C40, C24, C13, C38, C5, C30, C18).
+preferences(P10, C27, C48, C32, C34, C31, C41, C17, C44, C10, C49, C8, C23, C39, C22, C3, C16, C33, C35, C19, C7, C26, C36, C43, C2, C9, C45, C46, C14, C25, C15, C47, C12, C4, C20, C29, C11, C50, C21, C42, C6, C37, C40, C24, C28, C13, C38, C5, C1, C30, C18).
+preferences(P11, C49, C23, C3, C16, C35, C26, C4, C20, C6, C40, C13, C38, C1, C18, C14, C10, C8, C39, C22, C27, C33, C19, C7, C36, C43, C2, C9, C45, C48, C46, C32, C25, C34, C15, C47, C31, C12, C29, C11, C44, C41, C50, C21, C42, C37, C24, C17, C28, C5, C30).
+preferences(P12, C49, C22, C3, C25, C15, C4, C20, C50, C37, C40, C18, C43, C10, C8, C23, C39, C16, C27, C33, C35, C19, C7, C26, C36, C2, C9, C45, C48, C46, C32, C14, C34, C47, C31, C12, C29, C11, C44, C41, C21, C42, C6, C24, C17, C28, C13, C38, C5, C1, C30).
+preferences(P13, C10, C16, C27, C19, C2, C20, C11, C44, C42, C37, C40, C34, C49, C8, C23, C39, C22, C3, C33, C35, C7, C26, C36, C43, C9, C45, C48, C46, C32, C14, C25, C15, C47, C31, C12, C4, C29, C41, C50, C21, C6, C24, C17, C28, C13, C38, C5, C1, C30, C18).
+preferences(P14, C23, C27, C35, C43, C32, C31, C12, C4, C17, C5, C18, C15, C10, C49, C8, C39, C22, C3, C16, C33, C19, C7, C26, C36, C2, C9, C45, C48, C46, C14, C25, C34, C47, C20, C29, C11, C44, C41, C50, C21, C42, C6, C37, C40, C24, C28, C13, C38, C1, C30).
+preferences(P15, C27, C19, C36, C43, C2, C45, C25, C31, C12, C20, C40, C28, C30, C22, C10, C49, C8, C23, C39, C3, C16, C33, C35, C7, C26, C9, C48, C46, C32, C14, C34, C15, C47, C4, C29, C11, C44, C41, C50, C21, C42, C6, C37, C24, C17, C13, C38, C5, C1, C18).
+preferences(P16, C10, C39, C3, C27, C33, C7, C2, C9, C45, C48, C46, C32, C4, C6, C17, C38, C5, C29, C49, C8, C23, C22, C16, C35, C19, C26, C36, C43, C14, C25, C34, C15, C47, C31, C12, C20, C11, C44, C41, C50, C21, C42, C37, C40, C24, C28, C13, C1, C30, C18).
+preferences(P17, C10, C39, C3, C27, C35, C19, C7, C48, C4, C11, C44, C41, C49, C8, C23, C22, C16, C33, C26, C36, C43, C2, C9, C45, C46, C32, C14, C25, C34, C15, C47, C31, C12, C20, C29, C50, C21, C42, C6, C37, C40, C24, C17, C28, C13, C38, C5, C1, C30, C18).
+preferences(P18, C39, C22, C3, C16, C27, C43, C45, C48, C46, C14, C25, C34, C31, C37, C24, C17, C28, C30, C20, C10, C49, C8, C23, C33, C35, C19, C7, C26, C36, C2, C9, C32, C15, C47, C12, C4, C29, C11, C44, C41, C50, C21, C42, C6, C40, C13, C38, C5, C1, C18).
+preferences(P19, C10, C27, C35, C19, C7, C26, C36, C45, C46, C32, C31, C12, C29, C50, C6, C13, C1, C18, C9, C49, C8, C23, C39, C22, C3, C16, C33, C43, C2, C48, C14, C25, C34, C15, C47, C4, C20, C11, C44, C41, C21, C42, C37, C40, C24, C17, C28, C38, C5, C30).
+preferences(P20, C10, C23, C3, C16, C19, C26, C2, C9, C46, C14, C15, C47, C4, C41, C40, C28, C35, C49, C8, C39, C22, C27, C33, C7, C36, C43, C45, C48, C32, C25, C34, C31, C12, C20, C29, C11, C44, C50, C21, C42, C6, C37, C24, C17, C13, C38, C5, C1, C30, C18).
+preferences(P21, C49, C23, C35, C43, C2, C45, C48, C14, C12, C4, C20, C29, C41, C37, C13, C1, C3, C10, C8, C39, C22, C16, C27, C33, C19, C7, C26, C36, C9, C46, C32, C25, C34, C15, C47, C31, C11, C44, C50, C21, C42, C6, C40, C24, C17, C28, C38, C5, C30, C18).
+preferences(P22, C8, C39, C3, C16, C35, C36, C43, C32, C14, C15, C47, C29, C41, C21, C42, C37, C40, C13, C4, C10, C49, C23, C22, C27, C33, C19, C7, C26, C2, C9, C45, C48, C46, C25, C34, C31, C12, C20, C11, C44, C50, C6, C24, C17, C28, C38, C5, C1, C30, C18).
+preferences(P23, C8, C7, C36, C32, C47, C31, C20, C11, C21, C13, C18, C24, C10, C49, C23, C39, C22, C3, C16, C27, C33, C35, C19, C26, C43, C2, C9, C45, C48, C46, C14, C25, C34, C15, C12, C4, C29, C44, C41, C50, C42, C6, C37, C40, C17, C28, C38, C5, C1, C30).
+preferences(P24, C39, C34, C41, C21, C42, C40, C24, C38, C1, C11, C10, C49, C8, C23, C22, C3, C16, C27, C33, C35, C19, C7, C26, C36, C43, C2, C9, C45, C48, C46, C32, C14, C25, C15, C47, C31, C12, C4, C20, C29, C44, C50, C6, C37, C17, C28, C13, C5, C30, C18).
+preferences(P25, C10, C39, C36, C2, C9, C45, C46, C14, C29, C21, C17, C6, C49, C8, C23, C22, C3, C16, C27, C33, C35, C19, C7, C26, C43, C48, C32, C25, C34, C15, C47, C31, C12, C4, C20, C11, C44, C41, C50, C42, C37, C40, C24, C28, C13, C38, C5, C1, C30, C18).
+preferences(P26, C23, C16, C35, C2, C9, C45, C31, C20, C29, C21, C6, C37, C13, C46, C10, C49, C8, C39, C22, C3, C27, C33, C19, C7, C26, C36, C43, C48, C32, C14, C25, C34, C15, C47, C12, C4, C11, C44, C41, C50, C42, C40, C24, C17, C28, C38, C5, C1, C30, C18).
+preferences(P27, C22, C27, C2, C20, C50, C21, C28, C13, C30, C10, C49, C8, C23, C39, C3, C16, C33, C35, C19, C7, C26, C36, C43, C9, C45, C48, C46, C32, C14, C25, C34, C15, C47, C31, C12, C4, C29, C11, C44, C41, C42, C6, C37, C40, C24, C17, C38, C5, C1, C18).
+preferences(P28, C23, C39, C27, C33, C43, C9, C32, C25, C30, C50, C10, C49, C8, C22, C3, C16, C35, C19, C7, C26, C36, C2, C45, C48, C46, C14, C34, C15, C47, C31, C12, C4, C20, C29, C11, C44, C41, C21, C42, C6, C37, C40, C24, C17, C28, C13, C38, C5, C1, C18).
+preferences(P29, C10, C23, C39, C36, C9, C32, C25, C31, C29, C41, C37, C40, C24, C28, C38, C7, C49, C8, C22, C3, C16, C27, C33, C35, C19, C26, C43, C2, C45, C48, C46, C14, C34, C15, C47, C12, C4, C20, C11, C44, C50, C21, C42, C6, C17, C13, C5, C1, C30, C18).
+preferences(P30, C22, C9, C45, C25, C34, C15, C20, C29, C44, C41, C50, C42, C17, C1, C30, C27, C10, C49, C8, C23, C39, C3, C16, C33, C35, C19, C7, C26, C36, C43, C2, C48, C46, C32, C14, C47, C31, C12, C4, C11, C21, C6, C37, C40, C24, C28, C13, C38, C5, C18).
+preferences(P31, C35, C9, C45, C48, C32, C14, C31, C21, C40, C1, C18, C26, C10, C49, C8, C23, C39, C22, C3, C16, C27, C33, C19, C7, C36, C43, C2, C46, C25, C34, C15, C47, C12, C4, C20, C29, C11, C44, C41, C50, C42, C6, C37, C24, C17, C28, C13, C38, C5, C30).
+preferences(P32, C10, C49, C22, C3, C33, C9, C15, C42, C1, C12, C8, C23, C39, C16, C27, C35, C19, C7, C26, C36, C43, C2, C45, C48, C46, C32, C14, C25, C34, C47, C31, C4, C20, C29, C11, C44, C41, C50, C21, C6, C37, C40, C24, C17, C28, C13, C38, C5, C30, C18).
+preferences(P33, C10, C23, C7, C26, C9, C15, C4, C29, C44, C50, C24, C5, C32, C49, C8, C39, C22, C3, C16, C27, C33, C35, C19, C36, C43, C2, C45, C48, C46, C14, C25, C34, C47, C31, C12, C20, C11, C41, C21, C42, C6, C37, C40, C17, C28, C13, C38, C1, C30, C18).
+preferences(P34, C8, C22, C3, C35, C48, C46, C34, C29, C6, C13, C30, C2, C10, C49, C23, C39, C16, C27, C33, C19, C7, C26, C36, C43, C9, C45, C32, C14, C25, C15, C47, C31, C12, C4, C20, C11, C44, C41, C50, C21, C42, C37, C40, C24, C17, C28, C38, C5, C1, C18).
+preferences(P35, C8, C33, C26, C43, C9, C48, C14, C15, C47, C40, C24, C1, C18, C10, C49, C23, C39, C22, C3, C16, C27, C35, C19, C7, C36, C2, C45, C46, C32, C25, C34, C31, C12, C4, C20, C29, C11, C44, C41, C50, C21, C42, C6, C37, C17, C28, C13, C38, C5, C30).
+preferences(P36, C49, C39, C3, C27, C26, C36, C9, C45, C14, C25, C12, C11, C21, C28, C38, C18, C1, C10, C8, C23, C22, C16, C33, C35, C19, C7, C43, C2, C48, C46, C32, C34, C15, C47, C31, C4, C20, C29, C44, C41, C50, C42, C6, C37, C40, C24, C17, C13, C5, C30).
+preferences(P37, C19, C25, C12, C29, C50, C42, C40, C28, C18, C33, C10, C49, C8, C23, C39, C22, C3, C16, C27, C35, C7, C26, C36, C43, C2, C9, C45, C48, C46, C32, C14, C34, C15, C47, C31, C4, C20, C11, C44, C41, C21, C6, C37, C24, C17, C13, C38, C5, C1, C30).
+preferences(P38, C8, C16, C27, C33, C25, C34, C12, C4, C11, C17, C42, C10, C49, C23, C39, C22, C3, C35, C19, C7, C26, C36, C43, C2, C9, C45, C48, C46, C32, C14, C15, C47, C31, C20, C29, C44, C41, C50, C21, C6, C37, C40, C24, C28, C13, C38, C5, C1, C30, C18).
+preferences(P39, C23, C35, C7, C9, C48, C32, C34, C12, C29, C41, C6, C40, C10, C49, C8, C39, C22, C3, C16, C27, C33, C19, C26, C36, C43, C2, C45, C46, C14, C25, C15, C47, C31, C4, C20, C11, C44, C50, C21, C42, C37, C24, C17, C28, C13, C38, C5, C1, C30, C18).
+preferences(P40, C23, C16, C35, C4, C37, C24, C13, C18, C47, C10, C49, C8, C39, C22, C3, C27, C33, C19, C7, C26, C36, C43, C2, C9, C45, C48, C46, C32, C14, C25, C34, C15, C31, C12, C20, C29, C11, C44, C41, C50, C21, C42, C6, C40, C17, C28, C38, C5, C1, C30).
+preferences(P41, C10, C22, C33, C35, C7, C26, C43, C14, C34, C4, C11, C37, C5, C18, C40, C49, C8, C23, C39, C3, C16, C27, C19, C36, C2, C9, C45, C48, C46, C32, C25, C15, C47, C31, C12, C20, C29, C44, C41, C50, C21, C42, C6, C24, C17, C28, C13, C38, C1, C30).
+preferences(P42, C39, C22, C19, C7, C9, C4, C6, C37, C24, C28, C5, C1, C36, C10, C49, C8, C23, C3, C16, C27, C33, C35, C26, C43, C2, C45, C48, C46, C32, C14, C25, C34, C15, C47, C31, C12, C20, C29, C11, C44, C41, C50, C21, C42, C40, C17, C13, C38, C30, C18).
+preferences(P43, C39, C22, C16, C7, C26, C9, C48, C46, C15, C20, C44, C24, C13, C31, C10, C49, C8, C23, C3, C27, C33, C35, C19, C36, C43, C2, C45, C32, C14, C25, C34, C47, C12, C4, C29, C11, C41, C50, C21, C42, C6, C37, C40, C17, C28, C38, C5, C1, C30, C18).
+preferences(P44, C22, C16, C33, C35, C36, C9, C34, C41, C21, C28, C5, C19, C10, C49, C8, C23, C39, C3, C27, C7, C26, C43, C2, C45, C48, C46, C32, C14, C25, C15, C47, C31, C12, C4, C20, C29, C11, C44, C50, C42, C6, C37, C40, C24, C17, C13, C38, C1, C30, C18).
+preferences(P45, C39, C2, C45, C25, C4, C21, C42, C24, C17, C18, C8, C10, C49, C23, C22, C3, C16, C27, C33, C35, C19, C7, C26, C36, C43, C9, C48, C46, C32, C14, C34, C15, C47, C31, C12, C20, C29, C11, C44, C41, C50, C6, C37, C40, C28, C13, C38, C5, C1, C30).
+preferences(P46, C10, C3, C26, C2, C31, C20, C29, C44, C41, C21, C28, C18, C48, C49, C8, C23, C39, C22, C16, C27, C33, C35, C19, C7, C36, C43, C9, C45, C46, C32, C14, C25, C34, C15, C47, C12, C4, C11, C50, C42, C6, C37, C40, C24, C17, C13, C38, C5, C1, C30).
+preferences(P47, C35, C19, C46, C14, C34, C47, C31, C4, C20, C42, C37, C38, C16, C10, C49, C8, C23, C39, C22, C3, C27, C33, C7, C26, C36, C43, C2, C9, C45, C48, C32, C25, C15, C12, C29, C11, C44, C41, C50, C21, C6, C40, C24, C17, C28, C13, C5, C1, C30, C18).
+preferences(P48, C3, C2, C9, C46, C14, C47, C31, C4, C24, C30, C13, C10, C49, C8, C23, C39, C22, C16, C27, C33, C35, C19, C7, C26, C36, C43, C45, C48, C32, C25, C34, C15, C12, C20, C29, C11, C44, C41, C50, C21, C42, C6, C37, C40, C17, C28, C38, C5, C1, C18).
+preferences(P49, C8, C19, C26, C48, C46, C4, C11, C6, C37, C24, C1, C30, C21, C10, C49, C23, C39, C22, C3, C16, C27, C33, C35, C7, C36, C43, C2, C9, C45, C32, C14, C25, C34, C15, C47, C31, C12, C20, C29, C44, C41, C50, C42, C40, C17, C28, C13, C38, C5, C18).
+preferences(P50, C49, C8, C27, C45, C15, C20, C29, C44, C42, C6, C37, C38, C5, C17, C10, C23, C39, C22, C3, C16, C33, C35, C19, C7, C26, C36, C43, C2, C9, C48, C46, C32, C14, C25, C34, C47, C31, C12, C4, C11, C41, C50, C21, C40, C24, C28, C13, C1, C30, C18).

@@ -1,0 +1,12 @@
+personne(Lucas).
+personne(Manon).
+personne(Noah).
+personne(Sara).
+chambre(Ch1).
+chambre(Ch2).
+chambre(Ch3).
+chambre(Ch4).
+preferences(Lucas, Ch1, Ch2, Ch3, Ch4).
+preferences(Manon, Ch1, Ch3, Ch2, Ch4).
+preferences(Noah, Ch2, Ch1, Ch4, Ch3).
+preferences(Sara, Ch1, Ch2, Ch4, Ch3).
